@@ -15,9 +15,9 @@ Primer paso de cualquier sesión de trabajo: verificar que el MCP de SQL respond
 |---|---|---|---|
 | 0 | Setup: estructura, git, CLAUDE.md con plan | Repo versionado | Hecho |
 | 1 | Ingesta: BDD del proyecto + tabla raw (todo NVARCHAR) + SP importador del/los archivo(s) de data/raw/ (loop ejecutar→corregir) | `COUNT(*)` en raw == filas del archivo (sin truncamiento) | Hecho |
-| 2 | Exploración + calidad de datos: perfilar, VERIFICAR premisas contra la fuente real, fijar reglas de limpieza/ventana temporal, y PROPONER las preguntas de análisis que el dataset soporta | Doc de hallazgos; premisas confirmadas o corregidas; lista de preguntas de análisis (Fase 4) propuesta y aprobada por Erick | Pendiente |
+| 2 | Exploración + calidad de datos: perfilar, VERIFICAR premisas contra la fuente real, fijar reglas de limpieza/ventana temporal, y PROPONER las preguntas de análisis que el dataset soporta | Doc de hallazgos; premisas confirmadas o corregidas; lista de preguntas de análisis (Fase 4) propuesta y aprobada por Erick | Hecho |
 | 3 | Transformación: SPs que limpian/castean y materializan el modelo procesado (estrella ligera: fact + dims) | Tablas core pobladas; conteos cuadran con raw | Pendiente |
-| 4 | Análisis: una vista por pregunta de negocio en esquema `analysis`; export a JSON estático | Cada vista responde su pregunta; JSON generados | Pendiente |
+| 4 | Análisis: una vista por pregunta de negocio en esquema `analysis`; export a JSON estático; + modelo logístico de propensión (Python) para Q4 | Cada vista responde su pregunta; JSON generados; modelo Q4 con odds ratios | Pendiente |
 | 5 | Diseño de delivery: mapeo historia→visual, layout (anti-bloatware) | Brief de visualización aprobado | Pendiente |
 | 6 | HTML data-story en docs/ (front-end primario, hosteable en GitHub Pages), aplicando el design system de marca | Página carga, charts renderizan, usa tokens de marca | Pendiente |
 | 7 | Power BI: modelo + DAX + reporte PBIR + tema derivado de los tokens de marca + captura (capa aditiva) | Reporte abre y renderiza con el theme de marca; captura en powerbi/captures | Pendiente |
@@ -26,15 +26,23 @@ Primer paso de cualquier sesión de trabajo: verificar que el MCP de SQL respond
 Regla de corte anti-abandono: las fases 1→6 forman una pieza de portfolio completa y publicable por sí sola. La 7 es aditiva; si baja la energía, parar en 6 con entregable terminado, no a medias.
 
 ### Preguntas de análisis (Fase 4)
-<!-- Se fijan en Fase 2 y se aprueban ANTES de construir (regla anti-abandono). Origen: (a) preguntas que trae Erick, (b) candidatas derivadas de la exploración cuando el dataset es desconocido (ej. bajado de internet), o (c) mezcla. Listar aquí las acordadas; marcar core vs adicionales. -->
+Fijadas y aprobadas por Erick en Fase 2 (2026-07-02). Detalle y evidencia: `docs/data-quality-findings.md`.
+- **Q1** — ¿El crecimiento de quejas es real o artefacto de bordes de año parcial? (corrige el +140% → ~+65%; descompone efecto canal vs producto). *core*
+- **Q2** — ¿Existe temporada de quejas? (myth-busting: el pico de julio es artefacto; test sobre años completos). *core*
+- **Q3** — ¿Dónde pierde el banco? (matriz producto×issue por tasa de resolución desfavorable/monetary relief, con caveats de n). *core*
+- **Q4** — ¿Qué queja tiene precio? (drivers de monetary relief + **modelo logístico de propensión en Python**, odds ratios). *core, aprobado en alcance*
+- **Q5** — ¿Quién recibe respuestas fuera de plazo? (drivers del untimely con IC dado n chico). *core*
 
 ## Backlog (explícitamente diferido)
-<!-- Ideas diferidas. Nada se descarta sin registrarse aquí. -->
+- Benchmark geográfico normalizado por 100k hab. (requiere población del Census; enriquecimiento externo).
+- Auditoría del lag submitted→received / SLA CFPB→banco como caso de proceso (pequeño; el max 275d es Web).
+- Comparativo competitivo multi-banco (base CFPB completa) y análisis de texto libre (no está en este extracto).
 
 ## Stack
 - Motor de datos único: SQL Server, instancia `XTREMUS\DB001` (Windows Auth), vía MCP `sql-mcp-server`.
 - Consumo primario: HTML/JS data-story (ECharts vía CDN, sin build; hosteable en GitHub Pages desde /docs).
 - Consumo aditivo: Power BI + DAX (PBIR en repo + capturas + publish-to-web manual).
+- Inferencia (Fase 4, Q4): Python (pandas + statsmodels/scikit-learn) leyendo la capa procesada vía pyodbc; salida = odds ratios export a JSON.
 - Versionado: git local desde Fase 0.
 
 ## Diseño (marca) — input fijo
