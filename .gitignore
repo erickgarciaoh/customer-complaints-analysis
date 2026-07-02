@@ -3,6 +3,9 @@ node_modules/
 *.tmp
 outputs/
 
+# Derived load artifact (regenerated from data/raw/*.xlsx by tools/export_xlsx_to_csv.py).
+data/staging/
+
 # Power BI (PBIP): artefactos locales/usuario y cache, no versionar.
 # El .pbip, .Report/ y .SemanticModel/ (texto/TMDL) SI se versionan.
 **/.pbi/
