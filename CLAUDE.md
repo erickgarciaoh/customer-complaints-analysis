@@ -38,6 +38,10 @@ Fijadas y aprobadas por Erick en Fase 2 (2026-07-02). Detalle y evidencia: `docs
 - Auditoría del lag submitted→received / SLA CFPB→banco como caso de proceso (pequeño; el max 275d es Web).
 - Comparativo competitivo multi-banco (base CFPB completa) y análisis de texto libre (no está en este extracto).
 
+### Backlog de pulido (post-Fase 7, diferido 2026-07-03)
+- Formato numérico en-US en el reporte Power BI (`24.104` → `24,104`, `61,5%` → `61.5%`): es un cambio de *culture* del modelo, no por-visual. El data-story HTML ya está en en-US; el PBI quedó en es.
+- Scatter de la página Resolution: acortar las etiquetas de producto (columna `product_short` en el modelo) para evitar el solape leve en el clúster central. Hoy legible + hover.
+
 ## Stack
 - Motor de datos único: SQL Server, instancia `XTREMUS\DB001` (Windows Auth), vía MCP `sql-mcp-server`.
 - Consumo primario: HTML/JS data-story (ECharts vía CDN, sin build; hosteable en GitHub Pages desde /docs).
