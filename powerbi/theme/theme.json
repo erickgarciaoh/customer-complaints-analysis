@@ -1,0 +1,209 @@
+{
+  "name": "Erick Garcia — Personal Brand (Dark)",
+  "$schema": "https://raw.githubusercontent.com/microsoft/powerbi-desktop-samples/main/Report%20Theme%20JSON%20Schema/reportThemeSchema-2.114.json",
+  "dataColors": [
+    "#4a7fa5",
+    "#3d9e8c",
+    "#b55577",
+    "#7157a8",
+    "#6b7a8d",
+    "#8fae5a",
+    "#9c6b4e"
+  ],
+  "foreground": "#e7e5e0",
+  "foregroundNeutralSecondary": "#96928a",
+  "foregroundNeutralTertiary": "#6e84a0",
+  "background": "#111827",
+  "backgroundLight": "#1c2636",
+  "backgroundNeutral": "#263347",
+  "tableAccent": "#c27c35",
+  "hyperlink": "#e09a50",
+  "visitedHyperlink": "#c27c35",
+  "good": "#28a45a",
+  "neutral": "#c48520",
+  "bad": "#c03b3b",
+  "minimum": "#c03b3b",
+  "center": "#b5b1a8",
+  "maximum": "#28a45a",
+  "null": "#374459",
+  "textClasses": {
+    "callout": {
+      "fontFace": "Barlow",
+      "fontSize": 40,
+      "color": "#e7e5e0"
+    },
+    "title": {
+      "fontFace": "Barlow",
+      "fontSize": 14,
+      "color": "#e7e5e0"
+    },
+    "header": {
+      "fontFace": "Barlow",
+      "fontSize": 12,
+      "color": "#e7e5e0"
+    },
+    "label": {
+      "fontFace": "Barlow",
+      "fontSize": 11,
+      "color": "#96928a"
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#1c2636"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#374459"
+              }
+            },
+            "radius": 4
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "visualHeader": [
+          {
+            "show": true,
+            "foreground": {
+              "solid": {
+                "color": "#96928a"
+              }
+            },
+            "background": {
+              "solid": {
+                "color": "#1c2636"
+              }
+            },
+            "border": {
+              "solid": {
+                "color": "#374459"
+              }
+            }
+          }
+        ],
+        "title": [
+          {
+            "show": true,
+            "fontColor": {
+              "solid": {
+                "color": "#e7e5e0"
+              }
+            },
+            "background": {
+              "solid": {
+                "color": "#1c2636"
+              }
+            },
+            "alignment": "left",
+            "fontFamily": "Barlow",
+            "fontSize": 14
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#96928a"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#96928a"
+              }
+            },
+            "gridlineShow": true,
+            "gridlineColor": {
+              "solid": {
+                "color": "#374459"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#96928a"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#96928a"
+              }
+            },
+            "gridlineShow": true,
+            "gridlineColor": {
+              "solid": {
+                "color": "#374459"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#b5b1a8"
+              }
+            },
+            "titleColor": {
+              "solid": {
+                "color": "#96928a"
+              }
+            }
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#e7e5e0"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#111827"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#080c12"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

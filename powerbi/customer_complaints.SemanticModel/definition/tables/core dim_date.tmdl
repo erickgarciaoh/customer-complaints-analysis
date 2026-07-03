@@ -1,0 +1,109 @@
+table 'core dim_date'
+	lineageTag: 9b3bfd6d-797a-435b-9119-9de9b51d8219
+
+	column date_key
+		dataType: int64
+		formatString: 0
+		lineageTag: baa929e6-efe8-4543-83a5-1790aed70670
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column full_date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 058a81c8-4495-4c6e-a42e-4860dcc5b018
+		summarizeBy: none
+		sourceColumn: full_date
+
+		variation Variation
+			isDefault
+			relationship: a0d7c88a-bdba-4c10-a58a-dfcc4def18b5
+			defaultHierarchy: LocalDateTable_4168ac8b-022d-428e-82db-9029f510c63b.'Date Hierarchy'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: 3c1d4045-afc6-49de-af88-d1171fd28eb1
+		summarizeBy: sum
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column quarter
+		dataType: int64
+		formatString: 0
+		lineageTag: 341e34e0-3b8b-42ec-81dd-a28c2ea75e87
+		summarizeBy: sum
+		sourceColumn: quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column month
+		dataType: int64
+		formatString: 0
+		lineageTag: 3c0c2998-b870-4161-863c-35c43b0a7bd1
+		summarizeBy: sum
+		sourceColumn: month
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_abbr
+		dataType: string
+		lineageTag: 72a7f243-2615-4eaf-8e5a-5a1d396c5c70
+		summarizeBy: none
+		sourceColumn: month_abbr
+
+		annotation SummarizationSetBy = Automatic
+
+	column day_of_month
+		dataType: int64
+		formatString: 0
+		lineageTag: af60ba97-56ed-45bd-adc6-3ec6dfc33b23
+		summarizeBy: sum
+		sourceColumn: day_of_month
+
+		annotation SummarizationSetBy = Automatic
+
+	column day_of_week_iso
+		dataType: int64
+		formatString: 0
+		lineageTag: 04d3e0dc-0cb8-4c7c-9e2c-1f29688d42e4
+		summarizeBy: sum
+		sourceColumn: day_of_week_iso
+
+		annotation SummarizationSetBy = Automatic
+
+	column day_abbr
+		dataType: string
+		lineageTag: dbe93568-c5fb-4237-9ed4-c7a7d6a62e9d
+		summarizeBy: none
+		sourceColumn: day_abbr
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_partial_boundary_year
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 5bc7539c-047d-43a8-a32d-2166e5377f99
+		summarizeBy: none
+		sourceColumn: is_partial_boundary_year
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'core dim_date' = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database("XTREMUS\DB001", "customer_complaints"),
+				  #"Navigation 1" = Source{[Schema = "core", Item = "dim_date"]}[Data]
+				in
+				  #"Navigation 1"
+
+	annotation PBI_ResultType = Table
+

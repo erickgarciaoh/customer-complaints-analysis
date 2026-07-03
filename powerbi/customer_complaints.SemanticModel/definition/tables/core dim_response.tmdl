@@ -1,0 +1,58 @@
+table 'core dim_response'
+	lineageTag: 2ddf1bf1-075b-4c4f-be70-2a0b32ff4d1b
+
+	column response_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 4d1b53e2-3098-4a4b-9125-0c35a9cd3c84
+		summarizeBy: none
+		sourceColumn: response_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column response
+		dataType: string
+		lineageTag: 40eb986e-a1df-4937-98b2-d8c8754463c8
+		summarizeBy: none
+		sourceColumn: response
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_relief
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 769beda7-d8fe-45bd-9281-bd7923eaa4db
+		summarizeBy: none
+		sourceColumn: is_relief
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_monetary_relief
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 02b5883c-35fa-4d86-8feb-0635706b6f8d
+		summarizeBy: none
+		sourceColumn: is_monetary_relief
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_in_progress
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 09b0e3e9-11a3-4e01-a278-27b478b176db
+		summarizeBy: none
+		sourceColumn: is_in_progress
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'core dim_response' = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database("XTREMUS\DB001", "customer_complaints"),
+				  #"Navigation 1" = Source{[Schema = "core", Item = "dim_response"]}[Data]
+				in
+				  #"Navigation 1"
+
+	annotation PBI_ResultType = Table
+

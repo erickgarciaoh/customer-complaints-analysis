@@ -1,0 +1,63 @@
+table 'core dim_taxonomy'
+	lineageTag: 4c1f294c-d1ab-49c7-85a0-8974079c454a
+
+	column taxonomy_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 96de2b66-03e7-494c-b079-6c5a54690356
+		summarizeBy: none
+		sourceColumn: taxonomy_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column product
+		dataType: string
+		lineageTag: f20596cb-f9d6-4bc2-a7e6-e17077bf1ce4
+		summarizeBy: none
+		sourceColumn: product
+
+		annotation SummarizationSetBy = Automatic
+
+	column sub_product
+		dataType: string
+		lineageTag: 5f6cfb13-b9a4-48be-942c-cdc922881c84
+		summarizeBy: none
+		sourceColumn: sub_product
+
+		annotation SummarizationSetBy = Automatic
+
+	column issue
+		dataType: string
+		lineageTag: d6359caa-d05d-4613-aa60-4c323c484e66
+		summarizeBy: none
+		sourceColumn: issue
+
+		annotation SummarizationSetBy = Automatic
+
+	column sub_issue
+		dataType: string
+		lineageTag: d3773167-8428-4ac1-ba75-973b95f5577a
+		summarizeBy: none
+		sourceColumn: sub_issue
+
+		annotation SummarizationSetBy = Automatic
+
+	column nk
+		dataType: string
+		lineageTag: 47c5e42e-6ef8-4bd2-8586-c80c4b92879b
+		summarizeBy: none
+		sourceColumn: nk
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'core dim_taxonomy' = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database("XTREMUS\DB001", "customer_complaints"),
+				  #"Navigation 1" = Source{[Schema = "core", Item = "dim_taxonomy"]}[Data]
+				in
+				  #"Navigation 1"
+
+	annotation PBI_ResultType = Table
+

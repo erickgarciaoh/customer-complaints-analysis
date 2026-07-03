@@ -1,0 +1,25 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: es-CO
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["core dim_channel","core dim_date","core dim_response","core dim_state","core dim_taxonomy","core fact_complaint"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table 'core dim_channel'
+ref table 'core dim_date'
+ref table DateTableTemplate_31956363-c8d6-44f0-b9b9-6b560fc7e56b
+ref table LocalDateTable_4168ac8b-022d-428e-82db-9029f510c63b
+ref table 'core dim_response'
+ref table 'core dim_state'
+ref table 'core dim_taxonomy'
+ref table 'core fact_complaint'
+
+ref cultureInfo en-US
+

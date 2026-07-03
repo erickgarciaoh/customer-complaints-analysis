@@ -1,0 +1,31 @@
+table 'core dim_state'
+	lineageTag: a655215e-a1ed-4353-a7f6-dc5bebf8599e
+
+	column state_key
+		dataType: int64
+		formatString: 0
+		lineageTag: f399335a-6c8a-494e-94b2-aaaea0cd6534
+		summarizeBy: none
+		sourceColumn: state_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column state_code
+		dataType: string
+		lineageTag: d558eb89-1c21-43db-bf5a-ff0d440b1a68
+		summarizeBy: none
+		sourceColumn: state_code
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'core dim_state' = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database("XTREMUS\DB001", "customer_complaints"),
+				  #"Navigation 1" = Source{[Schema = "core", Item = "dim_state"]}[Data]
+				in
+				  #"Navigation 1"
+
+	annotation PBI_ResultType = Table
+

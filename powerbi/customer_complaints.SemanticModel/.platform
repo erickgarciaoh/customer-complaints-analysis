@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "customer_complaints"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "0adca59f-a871-44aa-8a69-195ff2ff5e52"
+  }
+}

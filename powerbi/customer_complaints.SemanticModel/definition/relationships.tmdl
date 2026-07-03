@@ -1,0 +1,42 @@
+relationship a0d7c88a-bdba-4c10-a58a-dfcc4def18b5
+	joinOnDateBehavior: datePartOnly
+	fromColumn: 'core dim_date'.full_date
+	toColumn: LocalDateTable_4168ac8b-022d-428e-82db-9029f510c63b.Date
+
+relationship c6a5417e-2c3a-4795-8878-521bbbb542da
+	fromColumn: 'core fact_complaint'.channel_key
+	toColumn: 'core dim_channel'.channel_key
+
+	annotation PBI_IsFromSource = FS
+
+relationship 306c0911-daeb-46de-b6df-d5857d1318cd
+	fromColumn: 'core fact_complaint'.date_received_key
+	toColumn: 'core dim_date'.date_key
+
+	annotation PBI_IsFromSource = FS
+
+relationship 9824768a-5280-44e7-a8f4-34404adcec30
+	isActive: false
+	fromColumn: 'core fact_complaint'.date_submitted_key
+	toColumn: 'core dim_date'.date_key
+
+	annotation PBI_IsFromSource = FS
+
+relationship 35fa2e26-ca7c-4bb1-9756-f0d870bcb652
+	fromColumn: 'core fact_complaint'.response_key
+	toColumn: 'core dim_response'.response_key
+
+	annotation PBI_IsFromSource = FS
+
+relationship 9881b205-669f-4b2e-9cc6-30b4aa7dbc79
+	fromColumn: 'core fact_complaint'.state_key
+	toColumn: 'core dim_state'.state_key
+
+	annotation PBI_IsFromSource = FS
+
+relationship 6beeb955-f127-43a4-8807-b3feef5ff576
+	fromColumn: 'core fact_complaint'.taxonomy_key
+	toColumn: 'core dim_taxonomy'.taxonomy_key
+
+	annotation PBI_IsFromSource = FS
+

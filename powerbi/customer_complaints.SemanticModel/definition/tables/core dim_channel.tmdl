@@ -1,0 +1,31 @@
+table 'core dim_channel'
+	lineageTag: 94f46816-4fe2-424e-a615-b488fbe52fce
+
+	column channel_key
+		dataType: int64
+		formatString: 0
+		lineageTag: 4060d426-17f6-4802-9e1b-e06711ccb4ca
+		summarizeBy: none
+		sourceColumn: channel_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column submitted_via
+		dataType: string
+		lineageTag: 87f176fb-4d1f-45d3-8f78-34e74c64141b
+		summarizeBy: none
+		sourceColumn: submitted_via
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'core dim_channel' = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database("XTREMUS\DB001", "customer_complaints"),
+				  #"Navigation 1" = Source{[Schema = "core", Item = "dim_channel"]}[Data]
+				in
+				  #"Navigation 1"
+
+	annotation PBI_ResultType = Table
+
