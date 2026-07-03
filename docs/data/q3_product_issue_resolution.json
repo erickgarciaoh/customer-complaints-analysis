@@ -1,0 +1,1112 @@
+[
+ {
+  "product": "Student loan",
+  "issue": "Credit monitoring or identity theft protection services",
+  "n_total": 2,
+  "n_closed": 2,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Vehicle loan or lease",
+  "issue": "Credit monitoring or identity theft protection services",
+  "n_total": 1,
+  "n_closed": 1,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Student loan",
+  "issue": "Getting a loan",
+  "n_total": 2,
+  "n_closed": 2,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Student loan",
+  "issue": "Improper use of your report",
+  "n_total": 1,
+  "n_closed": 1,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Vehicle loan or lease",
+  "issue": "Improper use of your report",
+  "n_total": 3,
+  "n_closed": 3,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Student loan",
+  "issue": "Incorrect information on your report",
+  "n_total": 5,
+  "n_closed": 5,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Problem adding money",
+  "n_total": 9,
+  "n_closed": 9,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Problem with a credit reporting company's investigation into an existing problem",
+  "n_total": 1,
+  "n_closed": 1,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Problem with an overdraft",
+  "n_total": 1,
+  "n_closed": 1,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Mortgage",
+  "issue": "Problem with fraud alerts or security freezes",
+  "n_total": 5,
+  "n_closed": 5,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Student loan",
+  "issue": "Struggling to repay your loan",
+  "n_total": 9,
+  "n_closed": 9,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Checking or savings account",
+  "issue": "Unable to get your credit report or credit score",
+  "n_total": 5,
+  "n_closed": 5,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "issue": "Unexpected or other fees",
+  "n_total": 2,
+  "n_closed": 2,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Vehicle was repossessed or sold the vehicle",
+  "n_total": 1,
+  "n_closed": 1,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Was approved for a loan, but didn't receive money",
+  "n_total": 1,
+  "n_closed": 1,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Was approved for a loan, but didn't receive the money",
+  "n_total": 4,
+  "n_closed": 4,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 0.0,
+  "no_relief_pct": 100.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Struggling to pay your loan",
+  "n_total": 26,
+  "n_closed": 26,
+  "monetary_pct": 3.85,
+  "any_relief_pct": 3.85,
+  "no_relief_pct": 96.15,
+  "small_sample": 1
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Confusing or misleading advertising or marketing",
+  "n_total": 19,
+  "n_closed": 18,
+  "monetary_pct": 5.56,
+  "any_relief_pct": 5.56,
+  "no_relief_pct": 94.44,
+  "small_sample": 1
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Getting a line of credit",
+  "n_total": 71,
+  "n_closed": 70,
+  "monetary_pct": 2.86,
+  "any_relief_pct": 5.71,
+  "no_relief_pct": 94.29,
+  "small_sample": 1
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Getting the loan",
+  "n_total": 32,
+  "n_closed": 32,
+  "monetary_pct": 6.25,
+  "any_relief_pct": 6.25,
+  "no_relief_pct": 93.75,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Advertising",
+  "n_total": 14,
+  "n_closed": 13,
+  "monetary_pct": 7.69,
+  "any_relief_pct": 7.69,
+  "no_relief_pct": 92.31,
+  "small_sample": 1
+ },
+ {
+  "product": "Vehicle loan or lease",
+  "issue": "Getting a loan or lease",
+  "n_total": 180,
+  "n_closed": 170,
+  "monetary_pct": 0.59,
+  "any_relief_pct": 9.41,
+  "no_relief_pct": 90.59,
+  "small_sample": 0
+ },
+ {
+  "product": "Debt collection",
+  "issue": "Attempts to collect debt not owed",
+  "n_total": 1351,
+  "n_closed": 1336,
+  "monetary_pct": 3.59,
+  "any_relief_pct": 9.58,
+  "no_relief_pct": 90.42,
+  "small_sample": 0
+ },
+ {
+  "product": "Debt collection",
+  "issue": "Took or threatened to take negative or legal action",
+  "n_total": 380,
+  "n_closed": 365,
+  "monetary_pct": 5.48,
+  "any_relief_pct": 9.59,
+  "no_relief_pct": 90.41,
+  "small_sample": 0
+ },
+ {
+  "product": "Student loan",
+  "issue": "Dealing with your lender or servicer",
+  "n_total": 20,
+  "n_closed": 20,
+  "monetary_pct": 5.0,
+  "any_relief_pct": 10.0,
+  "no_relief_pct": 90.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Debt collection",
+  "issue": "False statements or representation",
+  "n_total": 295,
+  "n_closed": 288,
+  "monetary_pct": 5.9,
+  "any_relief_pct": 10.07,
+  "no_relief_pct": 89.93,
+  "small_sample": 0
+ },
+ {
+  "product": "Vehicle loan or lease",
+  "issue": "Struggling to pay your loan",
+  "n_total": 60,
+  "n_closed": 60,
+  "monetary_pct": 8.33,
+  "any_relief_pct": 11.67,
+  "no_relief_pct": 88.33,
+  "small_sample": 1
+ },
+ {
+  "product": "Checking or savings account",
+  "issue": "Problem with fraud alerts or security freezes",
+  "n_total": 17,
+  "n_closed": 17,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 11.76,
+  "no_relief_pct": 88.24,
+  "small_sample": 1
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Problem with additional add-on products or services",
+  "n_total": 17,
+  "n_closed": 17,
+  "monetary_pct": 11.76,
+  "any_relief_pct": 11.76,
+  "no_relief_pct": 88.24,
+  "small_sample": 1
+ },
+ {
+  "product": "Mortgage",
+  "issue": "Struggling to pay mortgage",
+  "n_total": 1904,
+  "n_closed": 1894,
+  "monetary_pct": 2.75,
+  "any_relief_pct": 12.3,
+  "no_relief_pct": 87.7,
+  "small_sample": 0
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Managing, opening, or closing your mobile wallet account",
+  "n_total": 8,
+  "n_closed": 8,
+  "monetary_pct": 12.5,
+  "any_relief_pct": 12.5,
+  "no_relief_pct": 87.5,
+  "small_sample": 1
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Confusing or missing disclosures",
+  "n_total": 76,
+  "n_closed": 76,
+  "monetary_pct": 13.16,
+  "any_relief_pct": 13.16,
+  "no_relief_pct": 86.84,
+  "small_sample": 1
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Can't contact lender or servicer",
+  "n_total": 8,
+  "n_closed": 7,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 14.29,
+  "no_relief_pct": 85.71,
+  "small_sample": 1
+ },
+ {
+  "product": "Debt collection",
+  "issue": "Threatened to contact someone or share information improperly",
+  "n_total": 43,
+  "n_closed": 42,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 14.29,
+  "no_relief_pct": 85.71,
+  "small_sample": 1
+ },
+ {
+  "product": "Checking or savings account",
+  "issue": "Incorrect information on your report",
+  "n_total": 129,
+  "n_closed": 128,
+  "monetary_pct": 4.69,
+  "any_relief_pct": 14.84,
+  "no_relief_pct": 85.16,
+  "small_sample": 0
+ },
+ {
+  "product": "Debt collection",
+  "issue": "Written notification about debt",
+  "n_total": 487,
+  "n_closed": 477,
+  "monetary_pct": 3.98,
+  "any_relief_pct": 14.88,
+  "no_relief_pct": 85.12,
+  "small_sample": 0
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Other service problem",
+  "n_total": 81,
+  "n_closed": 81,
+  "monetary_pct": 16.05,
+  "any_relief_pct": 16.05,
+  "no_relief_pct": 83.95,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "issue": "Fraud or scam",
+  "n_total": 36,
+  "n_closed": 36,
+  "monetary_pct": 8.33,
+  "any_relief_pct": 16.67,
+  "no_relief_pct": 83.33,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "issue": "Identity theft protection or other monitoring services",
+  "n_total": 30,
+  "n_closed": 29,
+  "monetary_pct": 6.9,
+  "any_relief_pct": 17.24,
+  "no_relief_pct": 82.76,
+  "small_sample": 1
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Problem with customer service",
+  "n_total": 115,
+  "n_closed": 110,
+  "monetary_pct": 14.55,
+  "any_relief_pct": 17.27,
+  "no_relief_pct": 82.73,
+  "small_sample": 0
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "issue": "Unable to get your credit report or credit score",
+  "n_total": 46,
+  "n_closed": 46,
+  "monetary_pct": 6.52,
+  "any_relief_pct": 17.39,
+  "no_relief_pct": 82.61,
+  "small_sample": 1
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Fraud or scam",
+  "n_total": 1951,
+  "n_closed": 1913,
+  "monetary_pct": 17.2,
+  "any_relief_pct": 17.77,
+  "no_relief_pct": 82.23,
+  "small_sample": 0
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "issue": "Problem with a company's investigation into an existing issue",
+  "n_total": 74,
+  "n_closed": 72,
+  "monetary_pct": 8.33,
+  "any_relief_pct": 18.06,
+  "no_relief_pct": 81.94,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Struggling to pay your bill",
+  "n_total": 208,
+  "n_closed": 203,
+  "monetary_pct": 10.84,
+  "any_relief_pct": 18.23,
+  "no_relief_pct": 81.77,
+  "small_sample": 0
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "issue": "Incorrect information on your report",
+  "n_total": 4145,
+  "n_closed": 4075,
+  "monetary_pct": 3.56,
+  "any_relief_pct": 18.63,
+  "no_relief_pct": 81.37,
+  "small_sample": 0
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "issue": "Problem with a credit reporting company's investigation into an existing problem",
+  "n_total": 1641,
+  "n_closed": 1596,
+  "monetary_pct": 5.39,
+  "any_relief_pct": 18.73,
+  "no_relief_pct": 81.27,
+  "small_sample": 0
+ },
+ {
+  "product": "Checking or savings account",
+  "issue": "Problem with a credit reporting company's investigation into an existing problem",
+  "n_total": 20,
+  "n_closed": 20,
+  "monetary_pct": 10.0,
+  "any_relief_pct": 20.0,
+  "no_relief_pct": 80.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "issue": "Confusing or missing disclosures",
+  "n_total": 11,
+  "n_closed": 10,
+  "monetary_pct": 10.0,
+  "any_relief_pct": 20.0,
+  "no_relief_pct": 80.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Unable to get your credit report or credit score",
+  "n_total": 6,
+  "n_closed": 5,
+  "monetary_pct": 20.0,
+  "any_relief_pct": 20.0,
+  "no_relief_pct": 80.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Trouble using your card",
+  "n_total": 346,
+  "n_closed": 337,
+  "monetary_pct": 11.87,
+  "any_relief_pct": 20.77,
+  "no_relief_pct": 79.23,
+  "small_sample": 0
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "issue": "Improper use of your report",
+  "n_total": 1517,
+  "n_closed": 1458,
+  "monetary_pct": 0.69,
+  "any_relief_pct": 21.33,
+  "no_relief_pct": 78.67,
+  "small_sample": 0
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "issue": "Credit monitoring or identity theft protection services",
+  "n_total": 116,
+  "n_closed": 111,
+  "monetary_pct": 5.41,
+  "any_relief_pct": 21.62,
+  "no_relief_pct": 78.38,
+  "small_sample": 0
+ },
+ {
+  "product": "Vehicle loan or lease",
+  "issue": "Incorrect information on your report",
+  "n_total": 37,
+  "n_closed": 37,
+  "monetary_pct": 2.7,
+  "any_relief_pct": 21.62,
+  "no_relief_pct": 78.38,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Closing your account",
+  "n_total": 1077,
+  "n_closed": 1054,
+  "monetary_pct": 13.28,
+  "any_relief_pct": 21.82,
+  "no_relief_pct": 78.18,
+  "small_sample": 0
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Problem with a credit reporting company's investigation into an existing problem",
+  "n_total": 160,
+  "n_closed": 157,
+  "monetary_pct": 5.73,
+  "any_relief_pct": 22.93,
+  "no_relief_pct": 77.07,
+  "small_sample": 0
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Unauthorized transactions or other transaction problem",
+  "n_total": 155,
+  "n_closed": 152,
+  "monetary_pct": 20.39,
+  "any_relief_pct": 23.03,
+  "no_relief_pct": 76.97,
+  "small_sample": 0
+ },
+ {
+  "product": "Mortgage",
+  "issue": "Improper use of your report",
+  "n_total": 13,
+  "n_closed": 13,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 23.08,
+  "no_relief_pct": 76.92,
+  "small_sample": 1
+ },
+ {
+  "product": "Mortgage",
+  "issue": "Applying for a mortgage or refinancing an existing mortgage",
+  "n_total": 1017,
+  "n_closed": 1008,
+  "monetary_pct": 12.9,
+  "any_relief_pct": 23.12,
+  "no_relief_pct": 76.88,
+  "small_sample": 0
+ },
+ {
+  "product": "Mortgage",
+  "issue": "Incorrect information on your report",
+  "n_total": 186,
+  "n_closed": 185,
+  "monetary_pct": 1.08,
+  "any_relief_pct": 23.24,
+  "no_relief_pct": 76.76,
+  "small_sample": 0
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Money was not available when promised",
+  "n_total": 260,
+  "n_closed": 256,
+  "monetary_pct": 20.31,
+  "any_relief_pct": 23.44,
+  "no_relief_pct": 76.56,
+  "small_sample": 0
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Improper use of your report",
+  "n_total": 70,
+  "n_closed": 68,
+  "monetary_pct": 1.47,
+  "any_relief_pct": 23.53,
+  "no_relief_pct": 76.47,
+  "small_sample": 1
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Lost or stolen check",
+  "n_total": 50,
+  "n_closed": 46,
+  "monetary_pct": 21.74,
+  "any_relief_pct": 23.91,
+  "no_relief_pct": 76.09,
+  "small_sample": 1
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Unexpected or other fees",
+  "n_total": 90,
+  "n_closed": 87,
+  "monetary_pct": 24.14,
+  "any_relief_pct": 24.14,
+  "no_relief_pct": 75.86,
+  "small_sample": 1
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Other transaction problem",
+  "n_total": 571,
+  "n_closed": 561,
+  "monetary_pct": 22.28,
+  "any_relief_pct": 24.78,
+  "no_relief_pct": 75.22,
+  "small_sample": 0
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Loan payment wasn't credited to your account",
+  "n_total": 4,
+  "n_closed": 4,
+  "monetary_pct": 25.0,
+  "any_relief_pct": 25.0,
+  "no_relief_pct": 75.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "issue": "Confusing or misleading advertising or marketing",
+  "n_total": 8,
+  "n_closed": 8,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 25.0,
+  "no_relief_pct": 75.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "issue": "Excessive fees",
+  "n_total": 5,
+  "n_closed": 4,
+  "monetary_pct": 25.0,
+  "any_relief_pct": 25.0,
+  "no_relief_pct": 75.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Mortgage",
+  "issue": "Unable to get your credit report or credit score",
+  "n_total": 4,
+  "n_closed": 4,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 25.0,
+  "no_relief_pct": 75.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Problem with the payoff process at the end of the loan",
+  "n_total": 46,
+  "n_closed": 46,
+  "monetary_pct": 15.22,
+  "any_relief_pct": 26.09,
+  "no_relief_pct": 73.91,
+  "small_sample": 1
+ },
+ {
+  "product": "Vehicle loan or lease",
+  "issue": "Managing the loan or lease",
+  "n_total": 222,
+  "n_closed": 217,
+  "monetary_pct": 13.36,
+  "any_relief_pct": 26.27,
+  "no_relief_pct": 73.73,
+  "small_sample": 0
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "issue": "Problem with fraud alerts or security freezes",
+  "n_total": 70,
+  "n_closed": 64,
+  "monetary_pct": 14.06,
+  "any_relief_pct": 28.13,
+  "no_relief_pct": 71.88,
+  "small_sample": 1
+ },
+ {
+  "product": "Debt collection",
+  "issue": "Communication tactics",
+  "n_total": 180,
+  "n_closed": 179,
+  "monetary_pct": 3.91,
+  "any_relief_pct": 28.49,
+  "no_relief_pct": 71.51,
+  "small_sample": 0
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Problem with overdraft",
+  "n_total": 17,
+  "n_closed": 17,
+  "monetary_pct": 23.53,
+  "any_relief_pct": 29.41,
+  "no_relief_pct": 70.59,
+  "small_sample": 1
+ },
+ {
+  "product": "Checking or savings account",
+  "issue": "Opening an account",
+  "n_total": 2725,
+  "n_closed": 2625,
+  "monetary_pct": 11.77,
+  "any_relief_pct": 29.94,
+  "no_relief_pct": 70.06,
+  "small_sample": 0
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Lost or stolen money order",
+  "n_total": 10,
+  "n_closed": 10,
+  "monetary_pct": 30.0,
+  "any_relief_pct": 30.0,
+  "no_relief_pct": 70.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Credit monitoring or identity theft protection services",
+  "n_total": 21,
+  "n_closed": 20,
+  "monetary_pct": 5.0,
+  "any_relief_pct": 30.0,
+  "no_relief_pct": 70.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Mortgage",
+  "issue": "Problem with a credit reporting company's investigation into an existing problem",
+  "n_total": 35,
+  "n_closed": 35,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 31.43,
+  "no_relief_pct": 68.57,
+  "small_sample": 1
+ },
+ {
+  "product": "Mortgage",
+  "issue": "Trouble during payment process",
+  "n_total": 2827,
+  "n_closed": 2811,
+  "monetary_pct": 16.22,
+  "any_relief_pct": 31.55,
+  "no_relief_pct": 68.45,
+  "small_sample": 0
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Incorrect information on your report",
+  "n_total": 411,
+  "n_closed": 403,
+  "monetary_pct": 9.68,
+  "any_relief_pct": 31.76,
+  "no_relief_pct": 68.24,
+  "small_sample": 0
+ },
+ {
+  "product": "Vehicle loan or lease",
+  "issue": "Problem with a credit reporting company's investigation into an existing problem",
+  "n_total": 19,
+  "n_closed": 18,
+  "monetary_pct": 16.67,
+  "any_relief_pct": 33.33,
+  "no_relief_pct": 66.67,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "issue": "Problem with customer service",
+  "n_total": 9,
+  "n_closed": 9,
+  "monetary_pct": 11.11,
+  "any_relief_pct": 33.33,
+  "no_relief_pct": 66.67,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Problem getting a card or closing an account",
+  "n_total": 436,
+  "n_closed": 423,
+  "monetary_pct": 17.97,
+  "any_relief_pct": 33.57,
+  "no_relief_pct": 66.43,
+  "small_sample": 0
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Charged fees or interest you didn't expect",
+  "n_total": 44,
+  "n_closed": 44,
+  "monetary_pct": 27.27,
+  "any_relief_pct": 34.09,
+  "no_relief_pct": 65.91,
+  "small_sample": 1
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Problem when making payments",
+  "n_total": 38,
+  "n_closed": 38,
+  "monetary_pct": 18.42,
+  "any_relief_pct": 34.21,
+  "no_relief_pct": 65.79,
+  "small_sample": 1
+ },
+ {
+  "product": "Mortgage",
+  "issue": "Closing on a mortgage",
+  "n_total": 610,
+  "n_closed": 600,
+  "monetary_pct": 18.33,
+  "any_relief_pct": 35.83,
+  "no_relief_pct": 64.17,
+  "small_sample": 0
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Wrong amount charged or received",
+  "n_total": 50,
+  "n_closed": 49,
+  "monetary_pct": 36.73,
+  "any_relief_pct": 36.73,
+  "no_relief_pct": 63.27,
+  "small_sample": 1
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Credit limit changed",
+  "n_total": 8,
+  "n_closed": 8,
+  "monetary_pct": 25.0,
+  "any_relief_pct": 37.5,
+  "no_relief_pct": 62.5,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Unexpected or other fees",
+  "n_total": 570,
+  "n_closed": 534,
+  "monetary_pct": 36.7,
+  "any_relief_pct": 37.83,
+  "no_relief_pct": 62.17,
+  "small_sample": 0
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Trouble using the card",
+  "n_total": 605,
+  "n_closed": 590,
+  "monetary_pct": 26.61,
+  "any_relief_pct": 38.31,
+  "no_relief_pct": 61.69,
+  "small_sample": 0
+ },
+ {
+  "product": "Checking or savings account",
+  "issue": "Managing an account",
+  "n_total": 15109,
+  "n_closed": 14729,
+  "monetary_pct": 35.35,
+  "any_relief_pct": 38.57,
+  "no_relief_pct": 61.43,
+  "small_sample": 0
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Problem with a purchase or transfer",
+  "n_total": 1098,
+  "n_closed": 1073,
+  "monetary_pct": 37.37,
+  "any_relief_pct": 38.77,
+  "no_relief_pct": 61.23,
+  "small_sample": 0
+ },
+ {
+  "product": "Checking or savings account",
+  "issue": "Closing an account",
+  "n_total": 2953,
+  "n_closed": 2870,
+  "monetary_pct": 30.98,
+  "any_relief_pct": 38.85,
+  "no_relief_pct": 61.15,
+  "small_sample": 0
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Incorrect information on your report",
+  "n_total": 18,
+  "n_closed": 18,
+  "monetary_pct": 5.56,
+  "any_relief_pct": 38.89,
+  "no_relief_pct": 61.11,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Other features, terms, or problems",
+  "n_total": 1633,
+  "n_closed": 1566,
+  "monetary_pct": 30.08,
+  "any_relief_pct": 39.21,
+  "no_relief_pct": 60.79,
+  "small_sample": 0
+ },
+ {
+  "product": "Vehicle loan or lease",
+  "issue": "Problems at the end of the loan or lease",
+  "n_total": 111,
+  "n_closed": 111,
+  "monetary_pct": 19.82,
+  "any_relief_pct": 41.44,
+  "no_relief_pct": 58.56,
+  "small_sample": 0
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Advertising and marketing, including promotional offers",
+  "n_total": 487,
+  "n_closed": 465,
+  "monetary_pct": 27.74,
+  "any_relief_pct": 41.94,
+  "no_relief_pct": 58.06,
+  "small_sample": 0
+ },
+ {
+  "product": "Checking or savings account",
+  "issue": "Problem with a lender or other company charging your account",
+  "n_total": 2493,
+  "n_closed": 2400,
+  "monetary_pct": 40.75,
+  "any_relief_pct": 42.0,
+  "no_relief_pct": 58.0,
+  "small_sample": 0
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Problem with cash advance",
+  "n_total": 7,
+  "n_closed": 7,
+  "monetary_pct": 42.86,
+  "any_relief_pct": 42.86,
+  "no_relief_pct": 57.14,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Problem with a purchase shown on your statement",
+  "n_total": 4415,
+  "n_closed": 4352,
+  "monetary_pct": 41.61,
+  "any_relief_pct": 43.34,
+  "no_relief_pct": 56.66,
+  "small_sample": 0
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Getting a credit card",
+  "n_total": 1867,
+  "n_closed": 1817,
+  "monetary_pct": 3.14,
+  "any_relief_pct": 45.4,
+  "no_relief_pct": 54.6,
+  "small_sample": 0
+ },
+ {
+  "product": "Checking or savings account",
+  "issue": "Improper use of your report",
+  "n_total": 16,
+  "n_closed": 15,
+  "monetary_pct": 20.0,
+  "any_relief_pct": 46.67,
+  "no_relief_pct": 53.33,
+  "small_sample": 1
+ },
+ {
+  "product": "Checking or savings account",
+  "issue": "Credit monitoring or identity theft protection services",
+  "n_total": 17,
+  "n_closed": 17,
+  "monetary_pct": 23.53,
+  "any_relief_pct": 47.06,
+  "no_relief_pct": 52.94,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Problem when making payments",
+  "n_total": 1328,
+  "n_closed": 1303,
+  "monetary_pct": 39.91,
+  "any_relief_pct": 47.74,
+  "no_relief_pct": 52.26,
+  "small_sample": 0
+ },
+ {
+  "product": "Checking or savings account",
+  "issue": "Problem caused by your funds being low",
+  "n_total": 1330,
+  "n_closed": 1278,
+  "monetary_pct": 49.3,
+  "any_relief_pct": 49.92,
+  "no_relief_pct": 50.08,
+  "small_sample": 0
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Overdraft, savings, or rewards features",
+  "n_total": 2,
+  "n_closed": 2,
+  "monetary_pct": 50.0,
+  "any_relief_pct": 50.0,
+  "no_relief_pct": 50.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "issue": "Incorrect exchange rate",
+  "n_total": 6,
+  "n_closed": 6,
+  "monetary_pct": 50.0,
+  "any_relief_pct": 50.0,
+  "no_relief_pct": 50.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Improper use of your report",
+  "n_total": 4,
+  "n_closed": 4,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 50.0,
+  "no_relief_pct": 50.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Problem with fraud alerts or security freezes",
+  "n_total": 5,
+  "n_closed": 4,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 50.0,
+  "no_relief_pct": 50.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "issue": "Fees or interest",
+  "n_total": 1422,
+  "n_closed": 1380,
+  "monetary_pct": 52.32,
+  "any_relief_pct": 55.0,
+  "no_relief_pct": 45.0,
+  "small_sample": 0
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Can't stop withdrawals from your bank account",
+  "n_total": 2,
+  "n_closed": 2,
+  "monetary_pct": 100.0,
+  "any_relief_pct": 100.0,
+  "no_relief_pct": 0.0,
+  "small_sample": 1
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "issue": "Vehicle was damaged or destroyed the vehicle",
+  "n_total": 1,
+  "n_closed": 1,
+  "monetary_pct": 0.0,
+  "any_relief_pct": 100.0,
+  "no_relief_pct": 0.0,
+  "small_sample": 1
+ }
+]

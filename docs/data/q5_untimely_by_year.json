@@ -1,0 +1,65 @@
+[
+ {
+  "year": 2017,
+  "n_total": 5394,
+  "n_eval": 5394,
+  "n_untimely": 9,
+  "untimely_pct": 0.17,
+  "wilson_low": 0.09,
+  "wilson_high": 0.32
+ },
+ {
+  "year": 2018,
+  "n_total": 7872,
+  "n_eval": 7872,
+  "n_untimely": 12,
+  "untimely_pct": 0.15,
+  "wilson_low": 0.09,
+  "wilson_high": 0.27
+ },
+ {
+  "year": 2019,
+  "n_total": 7075,
+  "n_eval": 7075,
+  "n_untimely": 7,
+  "untimely_pct": 0.1,
+  "wilson_low": 0.05,
+  "wilson_high": 0.2
+ },
+ {
+  "year": 2020,
+  "n_total": 8942,
+  "n_eval": 8942,
+  "n_untimely": 62,
+  "untimely_pct": 0.69,
+  "wilson_low": 0.54,
+  "wilson_high": 0.89
+ },
+ {
+  "year": 2021,
+  "n_total": 11149,
+  "n_eval": 11149,
+  "n_untimely": 1224,
+  "untimely_pct": 10.98,
+  "wilson_low": 10.41,
+  "wilson_high": 11.57
+ },
+ {
+  "year": 2022,
+  "n_total": 12953,
+  "n_eval": 12953,
+  "n_untimely": 567,
+  "untimely_pct": 4.38,
+  "wilson_low": 4.04,
+  "wilson_high": 4.74
+ },
+ {
+  "year": 2023,
+  "n_total": 9131,
+  "n_eval": 7637,
+  "n_untimely": 522,
+  "untimely_pct": 6.84,
+  "wilson_low": 6.29,
+  "wilson_high": 7.42
+ }
+]

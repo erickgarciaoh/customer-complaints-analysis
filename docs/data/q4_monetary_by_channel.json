@@ -1,0 +1,37 @@
+[
+ {
+  "submitted_via": "Referral",
+  "n_closed": 10715,
+  "monetary_pct": 30.22
+ },
+ {
+  "submitted_via": "Web Referral",
+  "n_closed": 83,
+  "monetary_pct": 30.12
+ },
+ {
+  "submitted_via": "Phone",
+  "n_closed": 4552,
+  "monetary_pct": 26.45
+ },
+ {
+  "submitted_via": "Web",
+  "n_closed": 44127,
+  "monetary_pct": 22.68
+ },
+ {
+  "submitted_via": "Fax",
+  "n_closed": 233,
+  "monetary_pct": 17.17
+ },
+ {
+  "submitted_via": "Postal mail",
+  "n_closed": 1310,
+  "monetary_pct": 13.89
+ },
+ {
+  "submitted_via": "Email",
+  "n_closed": 2,
+  "monetary_pct": 0.0
+ }
+]

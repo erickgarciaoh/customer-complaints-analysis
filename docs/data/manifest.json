@@ -1,0 +1,128 @@
+{
+  "generated_utc": "2026-07-03T00:49:37+00:00",
+  "datasets": {
+    "q1_monthly_trend": {
+      "view": "analysis.v_q1_monthly_trend",
+      "rows": 76,
+      "columns": [
+        "year",
+        "month",
+        "month_start",
+        "n_complaints"
+      ]
+    },
+    "q1_annual": {
+      "view": "analysis.v_q1_annual",
+      "rows": 7,
+      "columns": [
+        "year",
+        "n_calendar",
+        "is_partial_year",
+        "n_may_aug_window"
+      ]
+    },
+    "q1_channel_by_year": {
+      "view": "analysis.v_q1_channel_by_year",
+      "rows": 37,
+      "columns": [
+        "year",
+        "submitted_via",
+        "n_complaints",
+        "pct_within_year"
+      ]
+    },
+    "q1_product_by_year": {
+      "view": "analysis.v_q1_product_by_year",
+      "rows": 63,
+      "columns": [
+        "year",
+        "product",
+        "n_complaints",
+        "pct_within_year"
+      ]
+    },
+    "q2_seasonality": {
+      "view": "analysis.v_q2_seasonality",
+      "rows": 12,
+      "columns": [
+        "month",
+        "n_all_years",
+        "n_complete_years",
+        "avg_per_complete_year",
+        "seasonal_index"
+      ]
+    },
+    "q3_product_resolution": {
+      "view": "analysis.v_q3_product_resolution",
+      "rows": 9,
+      "columns": [
+        "product",
+        "n_total",
+        "n_closed",
+        "monetary_pct",
+        "any_relief_pct",
+        "no_relief_pct"
+      ]
+    },
+    "q3_product_issue_resolution": {
+      "view": "analysis.v_q3_product_issue_resolution",
+      "rows": 111,
+      "columns": [
+        "product",
+        "issue",
+        "n_total",
+        "n_closed",
+        "monetary_pct",
+        "any_relief_pct",
+        "no_relief_pct",
+        "small_sample"
+      ]
+    },
+    "q4_monetary_by_channel": {
+      "view": "analysis.v_q4_monetary_by_channel",
+      "rows": 7,
+      "columns": [
+        "submitted_via",
+        "n_closed",
+        "monetary_pct"
+      ]
+    },
+    "q5_untimely_by_product": {
+      "view": "analysis.v_q5_untimely_by_product",
+      "rows": 9,
+      "columns": [
+        "product",
+        "n_eval",
+        "n_untimely",
+        "untimely_pct",
+        "wilson_low",
+        "wilson_high"
+      ]
+    },
+    "q5_untimely_by_channel": {
+      "view": "analysis.v_q5_untimely_by_channel",
+      "rows": 7,
+      "columns": [
+        "submitted_via",
+        "n_eval",
+        "n_untimely",
+        "untimely_pct",
+        "wilson_low",
+        "wilson_high"
+      ]
+    },
+    "q5_untimely_by_year": {
+      "view": "analysis.v_q5_untimely_by_year",
+      "rows": 7,
+      "columns": [
+        "year",
+        "n_total",
+        "n_eval",
+        "n_untimely",
+        "untimely_pct",
+        "wilson_low",
+        "wilson_high"
+      ]
+    }
+  }
+}

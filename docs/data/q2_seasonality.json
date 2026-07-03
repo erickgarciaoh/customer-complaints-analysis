@@ -1,0 +1,86 @@
+[
+ {
+  "month": 1,
+  "n_all_years": 4883,
+  "n_complete_years": 3700,
+  "avg_per_complete_year": 740.0,
+  "seasonal_index": 92.5
+ },
+ {
+  "month": 2,
+  "n_all_years": 4602,
+  "n_complete_years": 3510,
+  "avg_per_complete_year": 702.0,
+  "seasonal_index": 87.8
+ },
+ {
+  "month": 3,
+  "n_all_years": 5335,
+  "n_complete_years": 4106,
+  "avg_per_complete_year": 821.2,
+  "seasonal_index": 102.7
+ },
+ {
+  "month": 4,
+  "n_all_years": 5386,
+  "n_complete_years": 4328,
+  "avg_per_complete_year": 865.6,
+  "seasonal_index": 108.2
+ },
+ {
+  "month": 5,
+  "n_all_years": 5608,
+  "n_complete_years": 3779,
+  "avg_per_complete_year": 755.8,
+  "seasonal_index": 94.5
+ },
+ {
+  "month": 6,
+  "n_all_years": 5575,
+  "n_complete_years": 3856,
+  "avg_per_complete_year": 771.2,
+  "seasonal_index": 96.4
+ },
+ {
+  "month": 7,
+  "n_all_years": 6474,
+  "n_complete_years": 4024,
+  "avg_per_complete_year": 804.8,
+  "seasonal_index": 100.6
+ },
+ {
+  "month": 8,
+  "n_all_years": 5684,
+  "n_complete_years": 4301,
+  "avg_per_complete_year": 860.2,
+  "seasonal_index": 107.5
+ },
+ {
+  "month": 9,
+  "n_all_years": 4765,
+  "n_complete_years": 4130,
+  "avg_per_complete_year": 826.0,
+  "seasonal_index": 103.3
+ },
+ {
+  "month": 10,
+  "n_all_years": 4902,
+  "n_complete_years": 4251,
+  "avg_per_complete_year": 850.2,
+  "seasonal_index": 106.3
+ },
+ {
+  "month": 11,
+  "n_all_years": 4626,
+  "n_complete_years": 3965,
+  "avg_per_complete_year": 793.0,
+  "seasonal_index": 99.1
+ },
+ {
+  "month": 12,
+  "n_all_years": 4676,
+  "n_complete_years": 4041,
+  "avg_per_complete_year": 808.2,
+  "seasonal_index": 101.0
+ }
+]

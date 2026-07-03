@@ -1,0 +1,380 @@
+[
+ {
+  "year": 2017,
+  "product": "Checking or savings account",
+  "n_complaints": 2039,
+  "pct_within_year": 37.8
+ },
+ {
+  "year": 2017,
+  "product": "Mortgage",
+  "n_complaints": 1248,
+  "pct_within_year": 23.14
+ },
+ {
+  "year": 2017,
+  "product": "Credit card or prepaid card",
+  "n_complaints": 1125,
+  "pct_within_year": 20.86
+ },
+ {
+  "year": 2017,
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "n_complaints": 466,
+  "pct_within_year": 8.64
+ },
+ {
+  "year": 2017,
+  "product": "Debt collection",
+  "n_complaints": 287,
+  "pct_within_year": 5.32
+ },
+ {
+  "year": 2017,
+  "product": "Money transfer, virtual currency, or money service",
+  "n_complaints": 141,
+  "pct_within_year": 2.61
+ },
+ {
+  "year": 2017,
+  "product": "Vehicle loan or lease",
+  "n_complaints": 46,
+  "pct_within_year": 0.85
+ },
+ {
+  "year": 2017,
+  "product": "Payday loan, title loan, or personal loan",
+  "n_complaints": 34,
+  "pct_within_year": 0.63
+ },
+ {
+  "year": 2017,
+  "product": "Student loan",
+  "n_complaints": 8,
+  "pct_within_year": 0.15
+ },
+ {
+  "year": 2018,
+  "product": "Checking or savings account",
+  "n_complaints": 3176,
+  "pct_within_year": 40.35
+ },
+ {
+  "year": 2018,
+  "product": "Credit card or prepaid card",
+  "n_complaints": 1804,
+  "pct_within_year": 22.92
+ },
+ {
+  "year": 2018,
+  "product": "Mortgage",
+  "n_complaints": 1294,
+  "pct_within_year": 16.44
+ },
+ {
+  "year": 2018,
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "n_complaints": 761,
+  "pct_within_year": 9.67
+ },
+ {
+  "year": 2018,
+  "product": "Debt collection",
+  "n_complaints": 415,
+  "pct_within_year": 5.27
+ },
+ {
+  "year": 2018,
+  "product": "Money transfer, virtual currency, or money service",
+  "n_complaints": 306,
+  "pct_within_year": 3.89
+ },
+ {
+  "year": 2018,
+  "product": "Vehicle loan or lease",
+  "n_complaints": 65,
+  "pct_within_year": 0.83
+ },
+ {
+  "year": 2018,
+  "product": "Payday loan, title loan, or personal loan",
+  "n_complaints": 40,
+  "pct_within_year": 0.51
+ },
+ {
+  "year": 2018,
+  "product": "Student loan",
+  "n_complaints": 11,
+  "pct_within_year": 0.14
+ },
+ {
+  "year": 2019,
+  "product": "Checking or savings account",
+  "n_complaints": 3080,
+  "pct_within_year": 43.53
+ },
+ {
+  "year": 2019,
+  "product": "Credit card or prepaid card",
+  "n_complaints": 1789,
+  "pct_within_year": 25.29
+ },
+ {
+  "year": 2019,
+  "product": "Mortgage",
+  "n_complaints": 830,
+  "pct_within_year": 11.73
+ },
+ {
+  "year": 2019,
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "n_complaints": 627,
+  "pct_within_year": 8.86
+ },
+ {
+  "year": 2019,
+  "product": "Money transfer, virtual currency, or money service",
+  "n_complaints": 333,
+  "pct_within_year": 4.71
+ },
+ {
+  "year": 2019,
+  "product": "Debt collection",
+  "n_complaints": 305,
+  "pct_within_year": 4.31
+ },
+ {
+  "year": 2019,
+  "product": "Vehicle loan or lease",
+  "n_complaints": 76,
+  "pct_within_year": 1.07
+ },
+ {
+  "year": 2019,
+  "product": "Payday loan, title loan, or personal loan",
+  "n_complaints": 31,
+  "pct_within_year": 0.44
+ },
+ {
+  "year": 2019,
+  "product": "Student loan",
+  "n_complaints": 4,
+  "pct_within_year": 0.06
+ },
+ {
+  "year": 2020,
+  "product": "Checking or savings account",
+  "n_complaints": 3242,
+  "pct_within_year": 36.26
+ },
+ {
+  "year": 2020,
+  "product": "Credit card or prepaid card",
+  "n_complaints": 2552,
+  "pct_within_year": 28.54
+ },
+ {
+  "year": 2020,
+  "product": "Mortgage",
+  "n_complaints": 1143,
+  "pct_within_year": 12.78
+ },
+ {
+  "year": 2020,
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "n_complaints": 1044,
+  "pct_within_year": 11.68
+ },
+ {
+  "year": 2020,
+  "product": "Money transfer, virtual currency, or money service",
+  "n_complaints": 432,
+  "pct_within_year": 4.83
+ },
+ {
+  "year": 2020,
+  "product": "Debt collection",
+  "n_complaints": 353,
+  "pct_within_year": 3.95
+ },
+ {
+  "year": 2020,
+  "product": "Vehicle loan or lease",
+  "n_complaints": 105,
+  "pct_within_year": 1.17
+ },
+ {
+  "year": 2020,
+  "product": "Payday loan, title loan, or personal loan",
+  "n_complaints": 65,
+  "pct_within_year": 0.73
+ },
+ {
+  "year": 2020,
+  "product": "Student loan",
+  "n_complaints": 6,
+  "pct_within_year": 0.07
+ },
+ {
+  "year": 2021,
+  "product": "Checking or savings account",
+  "n_complaints": 4006,
+  "pct_within_year": 35.93
+ },
+ {
+  "year": 2021,
+  "product": "Credit card or prepaid card",
+  "n_complaints": 3084,
+  "pct_within_year": 27.66
+ },
+ {
+  "year": 2021,
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "n_complaints": 1642,
+  "pct_within_year": 14.73
+ },
+ {
+  "year": 2021,
+  "product": "Mortgage",
+  "n_complaints": 953,
+  "pct_within_year": 8.55
+ },
+ {
+  "year": 2021,
+  "product": "Debt collection",
+  "n_complaints": 671,
+  "pct_within_year": 6.02
+ },
+ {
+  "year": 2021,
+  "product": "Money transfer, virtual currency, or money service",
+  "n_complaints": 599,
+  "pct_within_year": 5.37
+ },
+ {
+  "year": 2021,
+  "product": "Vehicle loan or lease",
+  "n_complaints": 113,
+  "pct_within_year": 1.01
+ },
+ {
+  "year": 2021,
+  "product": "Payday loan, title loan, or personal loan",
+  "n_complaints": 76,
+  "pct_within_year": 0.68
+ },
+ {
+  "year": 2021,
+  "product": "Student loan",
+  "n_complaints": 5,
+  "pct_within_year": 0.04
+ },
+ {
+  "year": 2022,
+  "product": "Checking or savings account",
+  "n_complaints": 5186,
+  "pct_within_year": 40.04
+ },
+ {
+  "year": 2022,
+  "product": "Credit card or prepaid card",
+  "n_complaints": 3445,
+  "pct_within_year": 26.6
+ },
+ {
+  "year": 2022,
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "n_complaints": 1858,
+  "pct_within_year": 14.34
+ },
+ {
+  "year": 2022,
+  "product": "Money transfer, virtual currency, or money service",
+  "n_complaints": 1035,
+  "pct_within_year": 7.99
+ },
+ {
+  "year": 2022,
+  "product": "Mortgage",
+  "n_complaints": 774,
+  "pct_within_year": 5.98
+ },
+ {
+  "year": 2022,
+  "product": "Debt collection",
+  "n_complaints": 462,
+  "pct_within_year": 3.57
+ },
+ {
+  "year": 2022,
+  "product": "Vehicle loan or lease",
+  "n_complaints": 127,
+  "pct_within_year": 0.98
+ },
+ {
+  "year": 2022,
+  "product": "Payday loan, title loan, or personal loan",
+  "n_complaints": 63,
+  "pct_within_year": 0.49
+ },
+ {
+  "year": 2022,
+  "product": "Student loan",
+  "n_complaints": 3,
+  "pct_within_year": 0.02
+ },
+ {
+  "year": 2023,
+  "product": "Checking or savings account",
+  "n_complaints": 4085,
+  "pct_within_year": 44.74
+ },
+ {
+  "year": 2023,
+  "product": "Credit card or prepaid card",
+  "n_complaints": 2398,
+  "pct_within_year": 26.26
+ },
+ {
+  "year": 2023,
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "n_complaints": 1312,
+  "pct_within_year": 14.37
+ },
+ {
+  "year": 2023,
+  "product": "Money transfer, virtual currency, or money service",
+  "n_complaints": 607,
+  "pct_within_year": 6.65
+ },
+ {
+  "year": 2023,
+  "product": "Mortgage",
+  "n_complaints": 359,
+  "pct_within_year": 3.93
+ },
+ {
+  "year": 2023,
+  "product": "Debt collection",
+  "n_complaints": 243,
+  "pct_within_year": 2.66
+ },
+ {
+  "year": 2023,
+  "product": "Vehicle loan or lease",
+  "n_complaints": 101,
+  "pct_within_year": 1.11
+ },
+ {
+  "year": 2023,
+  "product": "Payday loan, title loan, or personal loan",
+  "n_complaints": 24,
+  "pct_within_year": 0.26
+ },
+ {
+  "year": 2023,
+  "product": "Student loan",
+  "n_complaints": 2,
+  "pct_within_year": 0.02
+ }
+]

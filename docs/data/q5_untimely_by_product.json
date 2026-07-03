@@ -1,0 +1,74 @@
+[
+ {
+  "product": "Debt collection",
+  "n_eval": 2687,
+  "n_untimely": 173,
+  "untimely_pct": 6.44,
+  "wilson_low": 5.57,
+  "wilson_high": 7.43
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "n_eval": 7520,
+  "n_untimely": 475,
+  "untimely_pct": 6.32,
+  "wilson_low": 5.79,
+  "wilson_high": 6.89
+ },
+ {
+  "product": "Vehicle loan or lease",
+  "n_eval": 617,
+  "n_untimely": 33,
+  "untimely_pct": 5.35,
+  "wilson_low": 3.83,
+  "wilson_high": 7.42
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "n_eval": 15785,
+  "n_untimely": 689,
+  "untimely_pct": 4.36,
+  "wilson_low": 4.06,
+  "wilson_high": 4.69
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "n_eval": 3384,
+  "n_untimely": 140,
+  "untimely_pct": 4.14,
+  "wilson_low": 3.52,
+  "wilson_high": 4.86
+ },
+ {
+  "product": "Checking or savings account",
+  "n_eval": 24104,
+  "n_untimely": 867,
+  "untimely_pct": 3.6,
+  "wilson_low": 3.37,
+  "wilson_high": 3.84
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "n_eval": 331,
+  "n_untimely": 10,
+  "untimely_pct": 3.02,
+  "wilson_low": 1.65,
+  "wilson_high": 5.47
+ },
+ {
+  "product": "Mortgage",
+  "n_eval": 6555,
+  "n_untimely": 16,
+  "untimely_pct": 0.24,
+  "wilson_low": 0.15,
+  "wilson_high": 0.4
+ },
+ {
+  "product": "Student loan",
+  "n_eval": 39,
+  "n_untimely": 0,
+  "untimely_pct": 0.0,
+  "wilson_low": 0.0,
+  "wilson_high": 8.97
+ }
+]

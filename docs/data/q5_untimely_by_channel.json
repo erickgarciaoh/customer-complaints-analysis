@@ -1,0 +1,58 @@
+[
+ {
+  "submitted_via": "Web Referral",
+  "n_eval": 83,
+  "n_untimely": 4,
+  "untimely_pct": 4.82,
+  "wilson_low": 1.89,
+  "wilson_high": 11.75
+ },
+ {
+  "submitted_via": "Web",
+  "n_eval": 44127,
+  "n_untimely": 1917,
+  "untimely_pct": 4.34,
+  "wilson_low": 4.16,
+  "wilson_high": 4.54
+ },
+ {
+  "submitted_via": "Phone",
+  "n_eval": 4552,
+  "n_untimely": 172,
+  "untimely_pct": 3.78,
+  "wilson_low": 3.26,
+  "wilson_high": 4.37
+ },
+ {
+  "submitted_via": "Referral",
+  "n_eval": 10715,
+  "n_untimely": 281,
+  "untimely_pct": 2.62,
+  "wilson_low": 2.34,
+  "wilson_high": 2.94
+ },
+ {
+  "submitted_via": "Postal mail",
+  "n_eval": 1310,
+  "n_untimely": 28,
+  "untimely_pct": 2.14,
+  "wilson_low": 1.48,
+  "wilson_high": 3.07
+ },
+ {
+  "submitted_via": "Fax",
+  "n_eval": 233,
+  "n_untimely": 1,
+  "untimely_pct": 0.43,
+  "wilson_low": 0.08,
+  "wilson_high": 2.39
+ },
+ {
+  "submitted_via": "Email",
+  "n_eval": 2,
+  "n_untimely": 0,
+  "untimely_pct": 0.0,
+  "wilson_low": 0.0,
+  "wilson_high": 65.76
+ }
+]

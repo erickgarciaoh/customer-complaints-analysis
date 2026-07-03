@@ -1,0 +1,224 @@
+[
+ {
+  "year": 2017,
+  "submitted_via": "Web",
+  "n_complaints": 3484,
+  "pct_within_year": 64.59
+ },
+ {
+  "year": 2017,
+  "submitted_via": "Referral",
+  "n_complaints": 1284,
+  "pct_within_year": 23.8
+ },
+ {
+  "year": 2017,
+  "submitted_via": "Phone",
+  "n_complaints": 283,
+  "pct_within_year": 5.25
+ },
+ {
+  "year": 2017,
+  "submitted_via": "Postal mail",
+  "n_complaints": 281,
+  "pct_within_year": 5.21
+ },
+ {
+  "year": 2017,
+  "submitted_via": "Fax",
+  "n_complaints": 62,
+  "pct_within_year": 1.15
+ },
+ {
+  "year": 2018,
+  "submitted_via": "Web",
+  "n_complaints": 4965,
+  "pct_within_year": 63.07
+ },
+ {
+  "year": 2018,
+  "submitted_via": "Referral",
+  "n_complaints": 2133,
+  "pct_within_year": 27.1
+ },
+ {
+  "year": 2018,
+  "submitted_via": "Phone",
+  "n_complaints": 376,
+  "pct_within_year": 4.78
+ },
+ {
+  "year": 2018,
+  "submitted_via": "Postal mail",
+  "n_complaints": 307,
+  "pct_within_year": 3.9
+ },
+ {
+  "year": 2018,
+  "submitted_via": "Fax",
+  "n_complaints": 91,
+  "pct_within_year": 1.16
+ },
+ {
+  "year": 2019,
+  "submitted_via": "Web",
+  "n_complaints": 4568,
+  "pct_within_year": 64.57
+ },
+ {
+  "year": 2019,
+  "submitted_via": "Referral",
+  "n_complaints": 1720,
+  "pct_within_year": 24.31
+ },
+ {
+  "year": 2019,
+  "submitted_via": "Phone",
+  "n_complaints": 537,
+  "pct_within_year": 7.59
+ },
+ {
+  "year": 2019,
+  "submitted_via": "Postal mail",
+  "n_complaints": 220,
+  "pct_within_year": 3.11
+ },
+ {
+  "year": 2019,
+  "submitted_via": "Fax",
+  "n_complaints": 29,
+  "pct_within_year": 0.41
+ },
+ {
+  "year": 2019,
+  "submitted_via": "Email",
+  "n_complaints": 1,
+  "pct_within_year": 0.01
+ },
+ {
+  "year": 2020,
+  "submitted_via": "Web",
+  "n_complaints": 6237,
+  "pct_within_year": 69.75
+ },
+ {
+  "year": 2020,
+  "submitted_via": "Referral",
+  "n_complaints": 1782,
+  "pct_within_year": 19.93
+ },
+ {
+  "year": 2020,
+  "submitted_via": "Phone",
+  "n_complaints": 694,
+  "pct_within_year": 7.76
+ },
+ {
+  "year": 2020,
+  "submitted_via": "Postal mail",
+  "n_complaints": 188,
+  "pct_within_year": 2.1
+ },
+ {
+  "year": 2020,
+  "submitted_via": "Fax",
+  "n_complaints": 40,
+  "pct_within_year": 0.45
+ },
+ {
+  "year": 2020,
+  "submitted_via": "Email",
+  "n_complaints": 1,
+  "pct_within_year": 0.01
+ },
+ {
+  "year": 2021,
+  "submitted_via": "Web",
+  "n_complaints": 8074,
+  "pct_within_year": 72.42
+ },
+ {
+  "year": 2021,
+  "submitted_via": "Referral",
+  "n_complaints": 2063,
+  "pct_within_year": 18.5
+ },
+ {
+  "year": 2021,
+  "submitted_via": "Phone",
+  "n_complaints": 897,
+  "pct_within_year": 8.05
+ },
+ {
+  "year": 2021,
+  "submitted_via": "Postal mail",
+  "n_complaints": 104,
+  "pct_within_year": 0.93
+ },
+ {
+  "year": 2021,
+  "submitted_via": "Fax",
+  "n_complaints": 11,
+  "pct_within_year": 0.1
+ },
+ {
+  "year": 2022,
+  "submitted_via": "Web",
+  "n_complaints": 10179,
+  "pct_within_year": 78.58
+ },
+ {
+  "year": 2022,
+  "submitted_via": "Referral",
+  "n_complaints": 1469,
+  "pct_within_year": 11.34
+ },
+ {
+  "year": 2022,
+  "submitted_via": "Phone",
+  "n_complaints": 1121,
+  "pct_within_year": 8.65
+ },
+ {
+  "year": 2022,
+  "submitted_via": "Postal mail",
+  "n_complaints": 142,
+  "pct_within_year": 1.1
+ },
+ {
+  "year": 2022,
+  "submitted_via": "Web Referral",
+  "n_complaints": 42,
+  "pct_within_year": 0.32
+ },
+ {
+  "year": 2023,
+  "submitted_via": "Web",
+  "n_complaints": 7916,
+  "pct_within_year": 86.69
+ },
+ {
+  "year": 2023,
+  "submitted_via": "Phone",
+  "n_complaints": 776,
+  "pct_within_year": 8.5
+ },
+ {
+  "year": 2023,
+  "submitted_via": "Referral",
+  "n_complaints": 315,
+  "pct_within_year": 3.45
+ },
+ {
+  "year": 2023,
+  "submitted_via": "Postal mail",
+  "n_complaints": 76,
+  "pct_within_year": 0.83
+ },
+ {
+  "year": 2023,
+  "submitted_via": "Web Referral",
+  "n_complaints": 48,
+  "pct_within_year": 0.53
+ }
+]

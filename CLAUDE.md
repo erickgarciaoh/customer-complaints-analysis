@@ -17,7 +17,7 @@ Primer paso de cualquier sesión de trabajo: verificar que el MCP de SQL respond
 | 1 | Ingesta: BDD del proyecto + tabla raw (todo NVARCHAR) + SP importador del/los archivo(s) de data/raw/ (loop ejecutar→corregir) | `COUNT(*)` en raw == filas del archivo (sin truncamiento) | Hecho |
 | 2 | Exploración + calidad de datos: perfilar, VERIFICAR premisas contra la fuente real, fijar reglas de limpieza/ventana temporal, y PROPONER las preguntas de análisis que el dataset soporta | Doc de hallazgos; premisas confirmadas o corregidas; lista de preguntas de análisis (Fase 4) propuesta y aprobada por Erick | Hecho |
 | 3 | Transformación: SPs que limpian/castean y materializan el modelo procesado (estrella ligera: fact + dims) | Tablas core pobladas; conteos cuadran con raw | Hecho |
-| 4 | Análisis: una vista por pregunta de negocio en esquema `analysis`; export a JSON estático; + modelo logístico de propensión (Python) para Q4 | Cada vista responde su pregunta; JSON generados; modelo Q4 con odds ratios | Pendiente |
+| 4 | Análisis: una vista por pregunta de negocio en esquema `analysis`; export a JSON estático; + modelo logístico de propensión (Python) para Q4 | Cada vista responde su pregunta; JSON generados; modelo Q4 con odds ratios | Hecho |
 | 5 | Diseño de delivery: mapeo historia→visual, layout (anti-bloatware) | Brief de visualización aprobado | Pendiente |
 | 6 | HTML data-story en docs/ (front-end primario, hosteable en GitHub Pages), aplicando el design system de marca | Página carga, charts renderizan, usa tokens de marca | Pendiente |
 | 7 | Power BI: modelo + DAX + reporte PBIR + tema derivado de los tokens de marca + captura (capa aditiva) | Reporte abre y renderiza con el theme de marca; captura en powerbi/captures | Pendiente |

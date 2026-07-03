@@ -1,0 +1,74 @@
+[
+ {
+  "product": "Student loan",
+  "n_total": 39,
+  "n_closed": 39,
+  "monetary_pct": 2.56,
+  "any_relief_pct": 5.13,
+  "no_relief_pct": 94.87
+ },
+ {
+  "product": "Debt collection",
+  "n_total": 2736,
+  "n_closed": 2687,
+  "monetary_pct": 4.13,
+  "any_relief_pct": 11.91,
+  "no_relief_pct": 88.09
+ },
+ {
+  "product": "Credit reporting, credit repair services, or other personal consumer reports",
+  "n_total": 7710,
+  "n_closed": 7520,
+  "monetary_pct": 3.63,
+  "any_relief_pct": 19.3,
+  "no_relief_pct": 80.7
+ },
+ {
+  "product": "Money transfer, virtual currency, or money service",
+  "n_total": 3453,
+  "n_closed": 3384,
+  "monetary_pct": 18.74,
+  "any_relief_pct": 19.95,
+  "no_relief_pct": 80.05
+ },
+ {
+  "product": "Payday loan, title loan, or personal loan",
+  "n_total": 333,
+  "n_closed": 331,
+  "monetary_pct": 12.69,
+  "any_relief_pct": 20.85,
+  "no_relief_pct": 79.15
+ },
+ {
+  "product": "Vehicle loan or lease",
+  "n_total": 633,
+  "n_closed": 617,
+  "monetary_pct": 9.89,
+  "any_relief_pct": 22.69,
+  "no_relief_pct": 77.31
+ },
+ {
+  "product": "Mortgage",
+  "n_total": 6601,
+  "n_closed": 6555,
+  "monetary_pct": 11.44,
+  "any_relief_pct": 24.81,
+  "no_relief_pct": 75.19
+ },
+ {
+  "product": "Checking or savings account",
+  "n_total": 24814,
+  "n_closed": 24104,
+  "monetary_pct": 33.3,
+  "any_relief_pct": 38.45,
+  "no_relief_pct": 61.55
+ },
+ {
+  "product": "Credit card or prepaid card",
+  "n_total": 16197,
+  "n_closed": 15785,
+  "monetary_pct": 30.4,
+  "any_relief_pct": 40.67,
+  "no_relief_pct": 59.33
+ }
+]

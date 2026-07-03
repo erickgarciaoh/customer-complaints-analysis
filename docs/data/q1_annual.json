@@ -1,0 +1,44 @@
+[
+ {
+  "year": 2017,
+  "n_calendar": 5394,
+  "is_partial_year": 1,
+  "n_may_aug_window": 2721
+ },
+ {
+  "year": 2018,
+  "n_calendar": 7872,
+  "is_partial_year": 0,
+  "n_may_aug_window": 2617
+ },
+ {
+  "year": 2019,
+  "n_calendar": 7075,
+  "is_partial_year": 0,
+  "n_may_aug_window": 2527
+ },
+ {
+  "year": 2020,
+  "n_calendar": 8942,
+  "is_partial_year": 0,
+  "n_may_aug_window": 2743
+ },
+ {
+  "year": 2021,
+  "n_calendar": 11149,
+  "is_partial_year": 0,
+  "n_may_aug_window": 3567
+ },
+ {
+  "year": 2022,
+  "n_calendar": 12953,
+  "is_partial_year": 0,
+  "n_may_aug_window": 4048
+ },
+ {
+  "year": 2023,
+  "n_calendar": 9131,
+  "is_partial_year": 1,
+  "n_may_aug_window": 4569
+ }
+]
