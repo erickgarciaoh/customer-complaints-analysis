@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quejas de consumidores · Bank of America ante la CFPB (2017–2023)</title>
+<meta name="description" content="Data-story sobre 62.516 quejas de consumidores contra Bank of America ante la CFPB. Qué crece, dónde duele y qué queja tiene precio — separando señal de artefacto.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23111827'/%3E%3Ctext x='16' y='23' font-family='Georgia,serif' font-size='19' font-weight='700' fill='%23C27C35' text-anchor='middle'%3EE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Barlow:wght@100;200;300;400;500;600&family=JetBrains+Mono:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/story.css">
+</head>
+<body>
+
+<div class="wrap">
+  <header class="masthead">
+    <span class="monogram">EG</span>
+    <span class="meta">Consumer Financial Protection Bureau · Bank of America · 2017–2023</span>
+  </header>
+</div>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap">
+    <p class="kicker overline">Un análisis de servicio al cliente con datos regulatorios reales</p>
+    <h1 class="display" id="hero-title">Dónde, cuándo y por qué<br>pierde el banco frente<br>a sus clientes.</h1>
+    <p class="deck">62.516 quejas de consumidores contra Bank of America ante la CFPB.
+      La lectura ingenua de estos datos engaña dos veces: el crecimiento y la
+      estacionalidad son, en buena parte, artefactos. Esto es lo que dicen cuando
+      se los mira bien.</p>
+
+    <div class="factsheet" role="list" aria-label="Cifras clave">
+      <div class="fact" role="listitem"><span class="v" data-num>62.516</span><span class="k">Quejas</span></div>
+      <div class="fact" role="listitem"><span class="v" data-num>6,3</span><span class="k">Años cubiertos</span></div>
+      <div class="fact" role="listitem"><span class="v" data-num>+65<span style="font-size:.6em">%</span></span><span class="k">Crecimiento real</span></div>
+      <div class="fact" role="listitem"><span class="v" data-num>24<span style="font-size:.6em">%</span></span><span class="k">Reciben dinero</span></div>
+      <div class="fact" role="listitem"><span class="v" data-num>3,9<span style="font-size:.6em">%</span></span><span class="k">Fuera de plazo</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ACT I — GROWTH ===================== -->
+<section aria-labelledby="act1-title">
+  <div class="wrap">
+    <div class="act-head">
+      <div class="act-num" aria-hidden="true">I</div>
+      <div class="col">
+        <h2 class="display act-title" id="act1-title">El crecimiento es real, pero es reciente y es Web.</h2>
+        <div class="belief">
+          <span class="naive">La lectura ingenua: “las quejas subieron +140% — el banco empeoró”.</span>
+          <span class="then">La realidad: ~+65%, concentrado desde 2021, y el alza neta vive entera en un solo canal.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <p>El titular del +140% compara un 2017 de solo ocho meses (la serie arranca en
+        mayo) contra un 2022 completo. Medido de forma comparable —la misma ventana
+        mayo–agosto en los siete años— el crecimiento real es de <strong>+65%</strong>,
+        y no es un ascenso constante: <strong>2017–2019 fue plano</strong> y el salto
+        ocurre desde 2021.</p>
+    </div>
+
+    <figure class="chart col-wide reveal-ready" aria-labelledby="c-q1trend-t">
+      <div class="chart-card">
+        <p class="c-title" id="c-q1trend-t">Quejas por mes</p>
+        <p class="c-sub">Volumen mensual, fechado por recepción en la CFPB. Meses parciales en los extremos.</p>
+        <div class="plot" id="plot-q1-trend" style="height:360px"></div>
+      </div>
+      <figcaption><span class="point">El alza es reciente.</span> La pendiente fuerte
+        aparece a partir de 2021; antes la serie es esencialmente plana.</figcaption>
+    </figure>
+
+    <div class="col" style="margin-top: var(--space-12)">
+      <p>¿De dónde salió ese crecimiento? Al separar por canal, casi todo el aumento
+        neto es <em class="term">Web</em>: su participación pasó de ~64% a
+        <strong>87%</strong>, mientras el volumen de los canales no-web se mantuvo
+        prácticamente constante. La hipótesis que sostiene la evidencia: quejarse se
+        volvió más fácil, no necesariamente el banco peor.</p>
+    </div>
+
+    <figure class="chart col-wide reveal-ready" aria-labelledby="c-q1chan-t">
+      <div class="chart-card">
+        <p class="c-title" id="c-q1chan-t">Quejas por año, Web frente al resto de canales</p>
+        <p class="c-sub">Barras apiladas, volumen absoluto por año.</p>
+        <div class="plot" id="plot-q1-channel" style="height:380px"></div>
+      </div>
+      <figcaption><span class="point">Todo el crecimiento neto es Web.</span> Los canales
+        no-web (teléfono, referral, correo) suman casi lo mismo en 2018 y en 2022.</figcaption>
+    </figure>
+
+    <div class="col" style="margin-top: var(--space-12)">
+      <p>Y por producto, el crecimiento no es parejo: lo empujan las cuentas
+        corrientes, las tarjetas y el credit reporting. Las hipotecas, en cambio,
+        <strong>cayeron</strong> en el período.</p>
+    </div>
+
+    <figure class="chart col-wide reveal-ready" aria-labelledby="c-q1prod-t">
+      <div class="chart-card">
+        <p class="c-title" id="c-q1prod-t">Cambio en volumen por producto, 2018 → 2022</p>
+        <p class="c-sub">Años completos, para evitar el sesgo de los extremos parciales.</p>
+        <div class="plot" id="plot-q1-product" style="height:340px"></div>
+      </div>
+      <figcaption><span class="point">Crecen las cuentas transaccionales; la hipoteca
+        retrocede.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================== ACT II — SEASON ===================== -->
+<section aria-labelledby="act2-title">
+  <div class="wrap">
+    <div class="act-head">
+      <div class="act-num" aria-hidden="true">II</div>
+      <div class="col">
+        <h2 class="display act-title" id="act2-title">La “temporada de julio” no existe.</h2>
+        <div class="belief">
+          <span class="naive">La lectura ingenua: “julio es el pico de quejas del año”.</span>
+          <span class="then">Corregido por los bordes de año parcial, julio es exactamente el promedio.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <p>Sumando todos los años, julio parece el mes más alto (6.474 quejas). Pero es
+        un artefacto de calendario: julio recibe datos de los siete años, mientras
+        septiembre–diciembre solo de seis (falta 2023) y enero–abril de seis (falta
+        2017). Al calcular el <em class="term">índice estacional solo sobre años
+        completos</em> (2018–2022), julio cae a <strong>100,6</strong> — el promedio
+        exacto. La estacionalidad real es una banda suave de ±10%.</p>
+    </div>
+
+    <figure class="chart col-wide reveal-ready" aria-labelledby="c-q2-t">
+      <div class="chart-card">
+        <p class="c-title" id="c-q2-t">Índice estacional por mes (años completos, base 100)</p>
+        <p class="c-sub">100 = el mes promedio. El pico crudo de julio se muestra como referencia.</p>
+        <div class="plot" id="plot-q2-season" style="height:360px"></div>
+      </div>
+      <figcaption><span class="point">No hay temporada de julio.</span> El aparente pico
+        desaparece cuando los meses se comparan sobre el mismo número de años.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================== ACT III — WHERE IT HURTS ===================== -->
+<section aria-labelledby="act3-title">
+  <div class="wrap">
+    <div class="act-head">
+      <div class="act-num" aria-hidden="true">III</div>
+      <div class="col">
+        <h2 class="display act-title" id="act3-title">El volumen no es el dolor.</h2>
+        <div class="belief">
+          <span class="naive">La lectura ingenua: “el problema está donde hay más quejas”.</span>
+          <span class="then">Los productos de mayor volumen son los que mejor se resuelven.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <p>Checking y tarjetas dominan en volumen, pero son los que <strong>menos</strong>
+        cierran sin compensación (~60%) y los que más dinero devuelven. Donde el banco
+        más a menudo cierra sin dar nada es en debt collection (88%), credit reporting
+        (81%) y money transfer (80%). Volumen y dolor apuntan a lugares distintos.</p>
+    </div>
+
+    <figure class="chart col-wide reveal-ready" aria-labelledby="c-q3sc-t">
+      <div class="chart-card">
+        <p class="c-title" id="c-q3sc-t">Volumen frente a tasa de resolución desfavorable</p>
+        <p class="c-sub">Cada punto es un producto. Eje X: quejas cerradas. Eje Y: % cerradas sin compensación.</p>
+        <div class="plot" id="plot-q3-scatter" style="height:440px"></div>
+      </div>
+      <figcaption><span class="point">Arriba-izquierda duele; abajo-derecha resuelve.</span>
+        Debt collection y credit reporting: mucho “sin relief”, poco volumen. Checking:
+        mucho volumen, más compensación.</figcaption>
+    </figure>
+
+    <div class="col" style="margin-top: var(--space-12)">
+      <p>Bajando al grano de producto × issue aparecen los bolsones concretos: los
+        problemas de deuda “no adeudada”, hipotecas “con dificultad para pagar” y
+        disputas de credit reporting concentran las peores tasas.</p>
+    </div>
+
+    <figure class="chart col-wide reveal-ready" aria-labelledby="c-q3hm-t">
+      <div class="chart-card">
+        <p class="c-title" id="c-q3hm-t">Los diez peores bolsones · producto × issue</p>
+        <p class="c-sub">Tasa de cierre sin compensación. Solo combinaciones con muestra fiable (n≥100).</p>
+        <div class="plot" id="plot-q3-heatmap" style="height:420px"></div>
+      </div>
+      <figcaption><span class="point">Los bolsones de dolor son específicos</span>, no
+        transversales a un producto entero.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================== ACT IV — WHAT HAS A PRICE ===================== -->
+<section aria-labelledby="act4-title">
+  <div class="wrap">
+    <div class="act-head">
+      <div class="act-num" aria-hidden="true">IV</div>
+      <div class="col">
+        <h2 class="display act-title" id="act4-title">¿Qué queja tiene precio?</h2>
+        <div class="belief">
+          <span class="naive">La pregunta: ¿qué predice que una queja termine en dinero?</span>
+          <span class="then">Un modelo logístico lo cuantifica: el producto manda, y checking es el rey.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <p>Una regresión logística sobre las 61.022 quejas cerradas modela la
+        probabilidad de <em class="term">monetary relief</em> según producto, canal y
+        estado. Leído como <strong>odds ratios contra checking</strong> (la categoría
+        base): todos los demás productos pagan menos. Credit reporting y debt
+        collection tienen ~1/12 de las probabilidades de checking; la hipoteca, ~1/4.</p>
+    </div>
+
+    <figure class="chart col-wide reveal-ready" aria-labelledby="c-q4-t">
+      <div class="chart-card">
+        <p class="c-title" id="c-q4-t">Propensión a compensación monetaria · odds ratios</p>
+        <p class="c-sub">Modelo logístico. Referencia OR=1 = checking. Barras de error: IC 95%.</p>
+        <div class="plot" id="plot-q4-forest" style="height:420px"></div>
+      </div>
+      <figcaption><span class="point">Frente a checking, todo producto paga menos.</span>
+        El eje es logarítmico; a la izquierda de 1, menor probabilidad de compensación.</figcaption>
+    </figure>
+
+    <figure class="chart col-wide reveal-ready" aria-labelledby="c-q4ch-t">
+      <div class="chart-card">
+        <p class="c-title" id="c-q4ch-t">Tasa de compensación monetaria por canal</p>
+        <p class="c-sub">Sobre quejas cerradas.</p>
+        <div class="plot" id="plot-q4-channel" style="height:280px"></div>
+      </div>
+      <figcaption><span class="point">Referral paga más que Web.</span> El canal que más
+        crece es también el que menos compensa.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================== ACT V — WHO WAITS ===================== -->
+<section aria-labelledby="act5-title">
+  <div class="wrap">
+    <div class="act-head">
+      <div class="act-num" aria-hidden="true">V</div>
+      <div class="col">
+        <h2 class="display act-title" id="act5-title">Las respuestas tardías son de 2021, no de un producto.</h2>
+        <div class="belief">
+          <span class="naive">La lectura ingenua: “ciertos productos responden tarde”.</span>
+          <span class="then">El driver dominante es el tiempo: un pico operativo en 2021.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="col">
+      <p>La tasa global de respuesta fuera de plazo es baja (3,9%), pero se concentra
+        brutalmente en el tiempo: era ~0,1% hasta 2019 y <strong>saltó a 10,98% en
+        2021</strong> —el año de la ola de volumen— para luego ceder. Es una historia
+        de capacidad operativa, no de producto.</p>
+    </div>
+
+    <figure class="chart col-wide reveal-ready" aria-labelledby="c-q5y-t">
+      <div class="chart-card">
+        <p class="c-title" id="c-q5y-t">Respuestas fuera de plazo por año</p>
+        <p class="c-sub">% de quejas evaluables con respuesta tardía. Banda: IC 95% de Wilson.</p>
+        <div class="plot" id="plot-q5-year" style="height:340px"></div>
+      </div>
+      <figcaption><span class="point">2021 es el pico operativo</span>, coincidiendo con
+        el salto de volumen del Acto I.</figcaption>
+    </figure>
+
+    <div class="col" style="margin-top: var(--space-12)">
+      <p>El producto importa, pero en segundo plano: debt collection y credit reporting
+        tardan más que la hipoteca. Los intervalos de Wilson son honestos con la
+        incertidumbre — student loan, con n=39, tiene un intervalo tan ancho que no se
+        puede distinguir de cero.</p>
+    </div>
+
+    <figure class="chart col-wide reveal-ready" aria-labelledby="c-q5p-t">
+      <div class="chart-card">
+        <p class="c-title" id="c-q5p-t">Respuestas fuera de plazo por producto</p>
+        <p class="c-sub">Ordenado por tasa. Barras de error: IC 95% de Wilson.</p>
+        <div class="plot" id="plot-q5-product" style="height:380px"></div>
+      </div>
+      <figcaption><span class="point">El producto es secundario</span>, y los intervalos
+        muestran dónde la muestra no alcanza para afirmar.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ===================== CODA ===================== -->
+<section aria-labelledby="coda-title">
+  <div class="wrap">
+    <div class="col">
+      <p class="overline">Síntesis</p>
+      <h2 class="display act-title" id="coda-title">Una ola que llegó por Web y tensó la capacidad.</h2>
+      <p class="lead" style="margin-top: var(--space-6)">Las cinco preguntas cuentan una
+        sola historia: el crecimiento reciente entró por el canal Web (Acto I), y esa
+        ola de 2021 es exactamente cuando las respuestas se atrasaron (Acto V). El
+        dinero, mientras tanto, se concentra donde el banco reconoce culpa
+        transaccional —checking, tarjetas— y casi nunca en las disputas de reporte
+        crediticio (Actos III–IV).</p>
+    </div>
+
+    <div class="col-wide method" style="margin-top: var(--space-10)">
+      <h3>Cómo está hecho</h3>
+      <ul>
+        <li>Ingesta y modelo en <span class="mono">SQL Server</span>: carga cruda (todo NVARCHAR) → estrella ligera <span class="mono">fact_complaint</span> + dimensiones, construida con loops agénticos (ejecutar → verificar → corregir).</li>
+        <li>Cada premisa de la exploración fue <strong>verificada contra la fuente</strong> antes de graficar; dos correcciones mayores (año parcial, artefacto estacional) nacieron ahí.</li>
+        <li>Q4: regresión logística en <span class="mono">Python / statsmodels</span> (odds ratios con IC 95%).</li>
+        <li>Q5: proporciones con <span class="mono">intervalos de Wilson</span>, apropiados para conteos escasos.</li>
+        <li>Front-end estático: vistas <span class="mono">analysis.*</span> exportadas a JSON; sin backend.</li>
+      </ul>
+
+      <ul class="limits" style="list-style:none; padding-left:0">
+        <li class="overline" style="color:var(--accent-on-dark)">Límites declarados</li>
+        <li>Solo mide quejas <strong>escaladas a la CFPB</strong>, no insatisfacción total: sesgo de selección severo. Sin denominador de clientes, no hay tasas de incidencia reales.</li>
+        <li>Un solo banco, sin comparativo competitivo. Sin el texto libre de las quejas.</li>
+        <li>2017 y 2023 son parciales; toda comparación interanual usa ventanas comparables o años completos.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fnote">
+      <span><strong>Erick García</strong> — Analista de datos / BI</span>
+      <span>Fuente: <a href="https://www.consumerfinance.gov/data-research/consumer-complaints/">CFPB Consumer Complaint Database</a> (pública)</span>
+      <span>SQL Server · Python · ECharts</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/vendor/echarts.min.js"></script>
+<script src="assets/story.js"></script>
+</body>
+</html>
