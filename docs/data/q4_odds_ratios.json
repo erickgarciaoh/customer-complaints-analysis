@@ -1,0 +1,656 @@
+{
+  "meta": {
+    "question": "Q4 - What complaint has a price? (drivers of monetary relief)",
+    "n_closed": 61022,
+    "base_rate_monetary": 0.2408,
+    "pseudo_r2_mcfadden": 0.0854,
+    "references": {
+      "product": "Checking or savings account",
+      "submitted_via": "Web",
+      "state_code": "CA"
+    },
+    "note": "issue excluded (nested in product -> collinear); see Q3 for issue-level detail"
+  },
+  "odds_ratios": [
+    {
+      "factor": "state_code",
+      "level": "WY",
+      "n": 21,
+      "odds_ratio": 2.049,
+      "ci_low": 0.801,
+      "ci_high": 5.24,
+      "p_value": 0.13436826296017373,
+      "reliable": false
+    },
+    {
+      "factor": "state_code",
+      "level": "ME",
+      "n": 150,
+      "odds_ratio": 1.446,
+      "ci_low": 1.007,
+      "ci_high": 2.075,
+      "p_value": 0.045547891779458914,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "SD",
+      "n": 34,
+      "odds_ratio": 1.333,
+      "ci_low": 0.631,
+      "ci_high": 2.816,
+      "p_value": 0.45168195534276634,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "ID",
+      "n": 120,
+      "odds_ratio": 1.184,
+      "ci_low": 0.783,
+      "ci_high": 1.791,
+      "p_value": 0.42334951058602655,
+      "reliable": true
+    },
+    {
+      "factor": "submitted_via",
+      "level": "Referral",
+      "n": 10715,
+      "odds_ratio": 1.129,
+      "ci_low": 1.074,
+      "ci_high": 1.186,
+      "p_value": 1.6140276838537163e-06,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "WI",
+      "n": 290,
+      "odds_ratio": 1.128,
+      "ci_low": 0.859,
+      "ci_high": 1.48,
+      "p_value": 0.38654425165094297,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "NE",
+      "n": 81,
+      "odds_ratio": 1.106,
+      "ci_low": 0.65,
+      "ci_high": 1.881,
+      "p_value": 0.7105998774733993,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "DC",
+      "n": 346,
+      "odds_ratio": 1.082,
+      "ci_low": 0.843,
+      "ci_high": 1.388,
+      "p_value": 0.5380149173676732,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "OR",
+      "n": 608,
+      "odds_ratio": 1.063,
+      "ci_low": 0.883,
+      "ci_high": 1.28,
+      "p_value": 0.5205621358791496,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "MN",
+      "n": 373,
+      "odds_ratio": 1.056,
+      "ci_low": 0.829,
+      "ci_high": 1.347,
+      "p_value": 0.6578442665799424,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "NC",
+      "n": 1689,
+      "odds_ratio": 1.025,
+      "ci_low": 0.908,
+      "ci_high": 1.157,
+      "p_value": 0.6892645733715355,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "NJ",
+      "n": 2606,
+      "odds_ratio": 1.02,
+      "ci_low": 0.923,
+      "ci_high": 1.127,
+      "p_value": 0.7009951520912943,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "WA",
+      "n": 1499,
+      "odds_ratio": 1.019,
+      "ci_low": 0.9,
+      "ci_high": 1.154,
+      "p_value": 0.7632470897291469,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "MA",
+      "n": 2095,
+      "odds_ratio": 1.0,
+      "ci_low": 0.894,
+      "ci_high": 1.118,
+      "p_value": 0.9979905690049065,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "NV",
+      "n": 1193,
+      "odds_ratio": 0.996,
+      "ci_low": 0.868,
+      "ci_high": 1.143,
+      "p_value": 0.9590676069735438,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "RI",
+      "n": 244,
+      "odds_ratio": 0.978,
+      "ci_low": 0.72,
+      "ci_high": 1.33,
+      "p_value": 0.8889428620660188,
+      "reliable": true
+    },
+    {
+      "factor": "submitted_via",
+      "level": "Web Referral",
+      "n": 83,
+      "odds_ratio": 0.974,
+      "ci_low": 0.598,
+      "ci_high": 1.586,
+      "p_value": 0.9158689117489356,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "TX",
+      "n": 4563,
+      "odds_ratio": 0.971,
+      "ci_low": 0.897,
+      "ci_high": 1.053,
+      "p_value": 0.479206583970025,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "NH",
+      "n": 196,
+      "odds_ratio": 0.949,
+      "ci_low": 0.675,
+      "ci_high": 1.334,
+      "p_value": 0.7636213448868557,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "FL",
+      "n": 6303,
+      "odds_ratio": 0.941,
+      "ci_low": 0.875,
+      "ci_high": 1.013,
+      "p_value": 0.10599485411276449,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "MO",
+      "n": 658,
+      "odds_ratio": 0.925,
+      "ci_low": 0.766,
+      "ci_high": 1.119,
+      "p_value": 0.42359469650501513,
+      "reliable": true
+    },
+    {
+      "factor": "submitted_via",
+      "level": "Phone",
+      "n": 4552,
+      "odds_ratio": 0.923,
+      "ci_low": 0.859,
+      "ci_high": 0.992,
+      "p_value": 0.028617530832081687,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "DE",
+      "n": 261,
+      "odds_ratio": 0.922,
+      "ci_low": 0.687,
+      "ci_high": 1.238,
+      "p_value": 0.5899977668423401,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "AZ",
+      "n": 1485,
+      "odds_ratio": 0.915,
+      "ci_low": 0.806,
+      "ci_high": 1.038,
+      "p_value": 0.1680044317710344,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "ND",
+      "n": 21,
+      "odds_ratio": 0.913,
+      "ci_low": 0.32,
+      "ci_high": 2.61,
+      "p_value": 0.8653919689721083,
+      "reliable": false
+    },
+    {
+      "factor": "state_code",
+      "level": "MT",
+      "n": 69,
+      "odds_ratio": 0.903,
+      "ci_low": 0.497,
+      "ci_high": 1.641,
+      "p_value": 0.7372918155319121,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "CT",
+      "n": 1067,
+      "odds_ratio": 0.897,
+      "ci_low": 0.772,
+      "ci_high": 1.042,
+      "p_value": 0.15353373701688017,
+      "reliable": true
+    },
+    {
+      "factor": "product",
+      "level": "Credit card or prepaid card",
+      "n": 15785,
+      "odds_ratio": 0.883,
+      "ci_low": 0.845,
+      "ci_high": 0.924,
+      "p_value": 4.429986167926022e-08,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "SC",
+      "n": 793,
+      "odds_ratio": 0.854,
+      "ci_low": 0.717,
+      "ci_high": 1.018,
+      "p_value": 0.0776678367049841,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "NY",
+      "n": 4347,
+      "odds_ratio": 0.849,
+      "ci_low": 0.781,
+      "ci_high": 0.924,
+      "p_value": 0.00015442201004902848,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "IL",
+      "n": 2204,
+      "odds_ratio": 0.848,
+      "ci_low": 0.758,
+      "ci_high": 0.947,
+      "p_value": 0.0035468913088272584,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "MD",
+      "n": 1921,
+      "odds_ratio": 0.846,
+      "ci_low": 0.752,
+      "ci_high": 0.95,
+      "p_value": 0.004815288615746244,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "HI",
+      "n": 108,
+      "odds_ratio": 0.817,
+      "ci_low": 0.501,
+      "ci_high": 1.331,
+      "p_value": 0.4172619728407615,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "NM",
+      "n": 212,
+      "odds_ratio": 0.814,
+      "ci_low": 0.58,
+      "ci_high": 1.143,
+      "p_value": 0.23438384049239458,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "OK",
+      "n": 292,
+      "odds_ratio": 0.795,
+      "ci_low": 0.595,
+      "ci_high": 1.062,
+      "p_value": 0.12034765108390157,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "AK",
+      "n": 109,
+      "odds_ratio": 0.791,
+      "ci_low": 0.486,
+      "ci_high": 1.286,
+      "p_value": 0.34361965765092983,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "AR",
+      "n": 257,
+      "odds_ratio": 0.791,
+      "ci_low": 0.581,
+      "ci_high": 1.078,
+      "p_value": 0.13739656337855283,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "CO",
+      "n": 570,
+      "odds_ratio": 0.785,
+      "ci_low": 0.636,
+      "ci_high": 0.969,
+      "p_value": 0.024341194958277846,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "PA",
+      "n": 1619,
+      "odds_ratio": 0.782,
+      "ci_low": 0.686,
+      "ci_high": 0.891,
+      "p_value": 0.00021148300464936696,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "TN",
+      "n": 738,
+      "odds_ratio": 0.771,
+      "ci_low": 0.639,
+      "ci_high": 0.93,
+      "p_value": 0.006553652126409041,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "KS",
+      "n": 307,
+      "odds_ratio": 0.753,
+      "ci_low": 0.565,
+      "ci_high": 1.004,
+      "p_value": 0.05344620532576542,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "UT",
+      "n": 199,
+      "odds_ratio": 0.749,
+      "ci_low": 0.515,
+      "ci_high": 1.088,
+      "p_value": 0.12862717578479463,
+      "reliable": true
+    },
+    {
+      "factor": "submitted_via",
+      "level": "Fax",
+      "n": 233,
+      "odds_ratio": 0.736,
+      "ci_low": 0.517,
+      "ci_high": 1.05,
+      "p_value": 0.0908201831280311,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "GA",
+      "n": 2849,
+      "odds_ratio": 0.728,
+      "ci_low": 0.655,
+      "ci_high": 0.808,
+      "p_value": 3.115083515578573e-09,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "VA",
+      "n": 1676,
+      "odds_ratio": 0.728,
+      "ci_low": 0.64,
+      "ci_high": 0.828,
+      "p_value": 1.2642565536594384e-06,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "MI",
+      "n": 1332,
+      "odds_ratio": 0.713,
+      "ci_low": 0.619,
+      "ci_high": 0.821,
+      "p_value": 2.6249489095676026e-06,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "LA",
+      "n": 243,
+      "odds_ratio": 0.71,
+      "ci_low": 0.498,
+      "ci_high": 1.013,
+      "p_value": 0.05922673881202648,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "MS",
+      "n": 140,
+      "odds_ratio": 0.692,
+      "ci_low": 0.429,
+      "ci_high": 1.116,
+      "p_value": 0.13090287539618384,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "IN",
+      "n": 305,
+      "odds_ratio": 0.677,
+      "ci_low": 0.505,
+      "ci_high": 0.908,
+      "p_value": 0.009135725380306336,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "AL",
+      "n": 265,
+      "odds_ratio": 0.632,
+      "ci_low": 0.45,
+      "ci_high": 0.889,
+      "p_value": 0.008348403370304317,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "OH",
+      "n": 722,
+      "odds_ratio": 0.624,
+      "ci_low": 0.509,
+      "ci_high": 0.766,
+      "p_value": 6.754231195186344e-06,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "VT",
+      "n": 53,
+      "odds_ratio": 0.574,
+      "ci_low": 0.285,
+      "ci_high": 1.156,
+      "p_value": 0.11996809251451955,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "KY",
+      "n": 154,
+      "odds_ratio": 0.543,
+      "ci_low": 0.34,
+      "ci_high": 0.865,
+      "p_value": 0.010209742747443734,
+      "reliable": true
+    },
+    {
+      "factor": "submitted_via",
+      "level": "Postal mail",
+      "n": 1310,
+      "odds_ratio": 0.522,
+      "ci_low": 0.444,
+      "ci_high": 0.614,
+      "p_value": 4.0273730028985685e-15,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "WV",
+      "n": 75,
+      "odds_ratio": 0.499,
+      "ci_low": 0.265,
+      "ci_high": 0.938,
+      "p_value": 0.030899639886883615,
+      "reliable": true
+    },
+    {
+      "factor": "product",
+      "level": "Money transfer, virtual currency, or money service",
+      "n": 3384,
+      "odds_ratio": 0.462,
+      "ci_low": 0.422,
+      "ci_high": 0.507,
+      "p_value": 3.012089608811518e-61,
+      "reliable": true
+    },
+    {
+      "factor": "state_code",
+      "level": "IA",
+      "n": 148,
+      "odds_ratio": 0.461,
+      "ci_low": 0.293,
+      "ci_high": 0.725,
+      "p_value": 0.0008035790076891423,
+      "reliable": true
+    },
+    {
+      "factor": "product",
+      "level": "Payday loan, title loan, or personal loan",
+      "n": 331,
+      "odds_ratio": 0.301,
+      "ci_low": 0.218,
+      "ci_high": 0.417,
+      "p_value": 5.265854709796302e-13,
+      "reliable": true
+    },
+    {
+      "factor": "product",
+      "level": "Mortgage",
+      "n": 6555,
+      "odds_ratio": 0.262,
+      "ci_low": 0.242,
+      "ci_high": 0.285,
+      "p_value": 1.0299430596487499e-229,
+      "reliable": true
+    },
+    {
+      "factor": "product",
+      "level": "Vehicle loan or lease",
+      "n": 617,
+      "odds_ratio": 0.227,
+      "ci_low": 0.174,
+      "ci_high": 0.296,
+      "p_value": 9.454749577074775e-28,
+      "reliable": true
+    },
+    {
+      "factor": "product",
+      "level": "Debt collection",
+      "n": 2687,
+      "odds_ratio": 0.089,
+      "ci_low": 0.073,
+      "ci_high": 0.108,
+      "p_value": 7.603783445497584e-134,
+      "reliable": true
+    },
+    {
+      "factor": "product",
+      "level": "Credit reporting, credit repair services, or other personal consumer reports",
+      "n": 7520,
+      "odds_ratio": 0.077,
+      "ci_low": 0.068,
+      "ci_high": 0.087,
+      "p_value": 0.0,
+      "reliable": true
+    },
+    {
+      "factor": "product",
+      "level": "Student loan",
+      "n": 39,
+      "odds_ratio": 0.055,
+      "ci_low": 0.008,
+      "ci_high": 0.404,
+      "p_value": 0.004325886988593641,
+      "reliable": true
+    },
+    {
+      "factor": "submitted_via",
+      "level": "Email",
+      "n": 2,
+      "odds_ratio": 0.0,
+      "ci_low": 0.0,
+      "ci_high": null,
+      "p_value": 1.0,
+      "reliable": false
+    }
+  ]
+}
