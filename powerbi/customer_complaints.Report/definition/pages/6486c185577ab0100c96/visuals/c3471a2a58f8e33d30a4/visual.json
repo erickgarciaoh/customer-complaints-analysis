@@ -1,0 +1,100 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "c3471a2a58f8e33d30a4",
+  "position": {
+    "x": 20,
+    "y": 40,
+    "z": 10,
+    "height": 300,
+    "width": 1240,
+    "tabOrder": 10
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Taxonomy"
+                    }
+                  },
+                  "Property": "product"
+                }
+              },
+              "queryRef": "Taxonomy.product",
+              "nativeQueryRef": "product",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Taxonomy"
+                    }
+                  },
+                  "Property": "issue"
+                }
+              },
+              "queryRef": "Taxonomy.issue",
+              "nativeQueryRef": "issue",
+              "active": false
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Complaints"
+                    }
+                  },
+                  "Property": "No Relief Rate"
+                }
+              },
+              "queryRef": "Complaints.No Relief Rate",
+              "nativeQueryRef": "No Relief Rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Complaints"
+                    }
+                  },
+                  "Property": "# Closed"
+                }
+              },
+              "queryRef": "Complaints.# Closed",
+              "nativeQueryRef": "# Closed"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "rowHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

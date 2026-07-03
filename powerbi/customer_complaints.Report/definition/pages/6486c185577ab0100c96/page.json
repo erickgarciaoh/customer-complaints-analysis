@@ -1,7 +1,7 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
   "name": "6486c185577ab0100c96",
-  "displayName": "Resolucion",
+  "displayName": "Resolution",
   "displayOption": "FitToPage",
   "height": 720,
   "width": 1280
