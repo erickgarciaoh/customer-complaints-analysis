@@ -64,3 +64,4 @@ El diseño del data-story HTML y del reporte de Power BI DEBE basarse en el desi
 - SQL en src/ numerado por orden de ejecución (01_, 02_, ...). Comentarios e identificadores en inglés.
 - Una vista analítica = una pregunta de negocio. Calcular desde el fact, no hardcodear.
 - Declarar supuestos del analista como hipótesis en los entregables, no como hechos. En proyecciones/forecasts, declarar límites del método (ej. "techo de planificación, no pronóstico").
+- **Idioma de los entregables públicos (data-story HTML, reporte Power BI): inglés** — la audiencia de portfolio es internacional (reclutadores). Formato numérico en-US (`62,516` / `3.9%`). Los docs internos (`docs/*.md`) y las conversaciones siguen en español.

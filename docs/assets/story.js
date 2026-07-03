@@ -17,19 +17,19 @@
   };
   const FONT = tok("--font-ui") || "Barlow, sans-serif";
 
-  const fmt = (n, d = 0) => Number(n).toLocaleString("de-DE", { minimumFractionDigits: d, maximumFractionDigits: d });
+  const fmt = (n, d = 0) => Number(n).toLocaleString("en-US", { minimumFractionDigits: d, maximumFractionDigits: d });
   const PROD_SHORT = {
     "Checking or savings account": "Checking",
-    "Credit card or prepaid card": "Tarjetas",
+    "Credit card or prepaid card": "Cards",
     "Credit reporting, credit repair services, or other personal consumer reports": "Credit reporting",
-    "Mortgage": "Hipoteca",
+    "Mortgage": "Mortgage",
     "Money transfer, virtual currency, or money service": "Money transfer",
     "Debt collection": "Debt collection",
     "Vehicle loan or lease": "Auto",
     "Payday loan, title loan, or personal loan": "Payday",
     "Student loan": "Student loan",
   };
-  const MONTHS = ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"];
+  const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
 
   // ---- shared option factories ----
   const baseText = { fontFamily: FONT, color: C.axis };
@@ -80,12 +80,48 @@
   // responsive left margin for long y-axis labels: never eat more than ~44% width
   function leftFor(id, desired) { return Math.min(desired, Math.round(elW(id) * 0.44)); }
 
+  const REDUCED = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const charts = new Map(); // id -> { chart, option }
+
   function mount(id, option) {
     const el = document.getElementById(id);
     if (!el) return;
     echarts.getInstanceByDom(el)?.dispose();
     const ch = echarts.init(el, null, { renderer: "svg" });
-    ch.setOption(option);
+    // Draw the final state immediately with animation OFF so the chart is never
+    // blank (IntersectionObserver doesn't fire in headless/hidden-tab renders);
+    // the build animation is replayed on scroll-in via animateIn().
+    ch.setOption(Object.assign({}, option, { animation: false }));
+    charts.set(id, { chart: ch, option });
+  }
+
+  // replay the entrance animation: clear() + setOption() re-runs ECharts' build
+  // animation with the same data (a plain setOption would no-op, data unchanged).
+  function animateIn(id) {
+    if (REDUCED) return;
+    const rec = charts.get(id);
+    if (!rec) return;
+    rec.chart.clear();
+    rec.chart.setOption(rec.option); // animation defaults on
+  }
+
+  // count a hero KPI from 0 to its target, preserving prefix / small-% suffix
+  function countUp(el) {
+    const to = parseFloat(el.dataset.countTo);
+    if (!isFinite(to)) return;
+    const dec = parseInt(el.dataset.countDecimals || "0", 10);
+    const prefix = el.dataset.countPrefix || "";
+    const suffix = el.dataset.countSuffix ? `<span style="font-size:.6em">${el.dataset.countSuffix}</span>` : "";
+    const render = (v) => { el.innerHTML = prefix + fmt(v, dec) + suffix; };
+    if (REDUCED) { render(to); return; }
+    const dur = 1100, ease = (t) => 1 - Math.pow(1 - t, 4); // ease-out-quart
+    let t0;
+    requestAnimationFrame(function frame(now) {
+      if (t0 === undefined) t0 = now;
+      const t = Math.min((now - t0) / dur, 1);
+      render(to * ease(t));
+      if (t < 1) requestAnimationFrame(frame);
+    });
   }
 
   // ================= renderers =================
@@ -95,7 +131,7 @@
     mount("plot-q1-trend", {
       textStyle: baseText,
       grid: { left: 48, right: 20, top: 24, bottom: 32 },
-      tooltip: tooltip((p) => `<b>${p.data[0].slice(0, 7)}</b><br>${fmt(p.data[1])} quejas`),
+      tooltip: tooltip((p) => `<b>${p.data[0].slice(0, 7)}</b><br>${fmt(p.data[1])} complaints`),
       xAxis: Object.assign(valAxis({ type: "time" }), { splitLine: { show: false }, axisLine: { lineStyle: { color: C.grid } } }),
       yAxis: valAxis({}),
       series: [{
@@ -103,7 +139,7 @@
         lineStyle: { color: C.accent, width: 2 }, itemStyle: { color: C.accent },
         areaStyle: { color: "rgba(194,124,53,0.08)" },
         markLine: {
-          symbol: "none", silent: true, label: { formatter: "la ola de 2021", color: C.accentPress, fontFamily: FONT, fontSize: 11, position: "insideEndTop" },
+          symbol: "none", silent: true, label: { formatter: "the 2021 wave", color: C.accentPress, fontFamily: FONT, fontSize: 11, position: "insideEndTop" },
           lineStyle: { color: C.accentPress, type: "dashed", width: 1 },
           data: [{ xAxis: "2021-01-01" }],
         },
@@ -118,14 +154,14 @@
     mount("plot-q1-channel", {
       textStyle: baseText,
       grid: { left: 52, right: 16, top: 40, bottom: 30 },
-      legend: { data: ["Web", "Otros canales"], top: 4, right: 4, textStyle: { color: C.axis, fontFamily: FONT }, icon: "roundRect", itemWidth: 12, itemHeight: 12 },
+      legend: { data: ["Web", "Other channels"], top: 4, right: 4, textStyle: { color: C.axis, fontFamily: FONT }, icon: "roundRect", itemWidth: 12, itemHeight: 12 },
       tooltip: Object.assign(tooltip(), { trigger: "axis", axisPointer: { type: "shadow" },
         formatter: (ps) => `<b>${ps[0].axisValue}</b><br>` + ps.map((p) => `${p.seriesName}: ${fmt(p.value)}`).join("<br>") }),
       xAxis: catAxis({ data: years }),
       yAxis: valAxis({}),
       series: [
         { name: "Web", type: "bar", stack: "t", data: web, itemStyle: { color: C.accent }, barMaxWidth: 46 },
-        { name: "Otros canales", type: "bar", stack: "t", data: other, itemStyle: { color: C.muted } },
+        { name: "Other channels", type: "bar", stack: "t", data: other, itemStyle: { color: C.muted } },
       ],
     });
   }
@@ -140,7 +176,7 @@
     mount("plot-q1-product", {
       textStyle: baseText,
       grid: { left: leftFor("plot-q1-product", 120), right: 44, top: 12, bottom: 28 },
-      tooltip: tooltip((p) => `<b>${p.name}</b><br>${p.value > 0 ? "+" : ""}${fmt(p.value)} quejas`),
+      tooltip: tooltip((p) => `<b>${p.name}</b><br>${p.value > 0 ? "+" : ""}${fmt(p.value)} complaints`),
       xAxis: valAxis({}),
       yAxis: catAxis({ data: growth.map((d) => d.p), axisLabel: { color: C.axis, fontFamily: FONT, fontSize: 12, width: leftFor("plot-q1-product", 120) - 12, overflow: "truncate" } }),
       series: [{
@@ -157,7 +193,7 @@
     mount("plot-q2-season", {
       textStyle: baseText,
       grid: { left: 44, right: 20, top: 20, bottom: 30 },
-      tooltip: tooltip((p) => `<b>${MONTHS[p.dataIndex]}</b><br>índice ${fmt(p.value, 1)}<br><span style="color:#96928a">crudo: ${fmt(rows[p.dataIndex].n_all_years)}</span>`),
+      tooltip: tooltip((p) => `<b>${MONTHS[p.dataIndex]}</b><br>index ${fmt(p.value, 1)}<br><span style="color:#96928a">raw: ${fmt(rows[p.dataIndex].n_all_years)}</span>`),
       xAxis: catAxis({ data: rows.map((r) => MONTHS[r.month - 1]) }),
       yAxis: valAxis({ min: 80, max: 115, axisLabel: { formatter: "{value}", color: C.axis, fontFamily: FONT } }),
       series: [{
@@ -165,9 +201,9 @@
         data: rows.map((r) => ({ value: r.seasonal_index, itemStyle: { color: r.month === 7 ? C.accent : C.muted } })),
         markLine: { symbol: "none", silent: true, data: [{ yAxis: 100 }],
           lineStyle: { color: C.ink, type: "dashed", width: 1 },
-          label: { formatter: "promedio = 100", color: C.axis, fontFamily: FONT, fontSize: 11, position: "insideStartTop" } },
+          label: { formatter: "average = 100", color: C.axis, fontFamily: FONT, fontSize: 11, position: "insideStartTop" } },
         markPoint: { silent: true, symbol: "pin", symbolSize: 0,
-          data: [{ coord: [6, jul.seasonal_index], value: "julio: crudo 6.474 → índice 100,6",
+          data: [{ coord: [6, jul.seasonal_index], value: "July: raw 6,474 → index 100.6",
             label: { color: C.accentPress, fontFamily: FONT, fontSize: 11, position: "top", offset: [0, -6] } }] },
       }],
     });
@@ -182,9 +218,9 @@
     mount("plot-q3-scatter", {
       textStyle: baseText,
       grid: { left: 52, right: 30, top: 20, bottom: 44 },
-      tooltip: tooltip((p) => `<b>${p.data.name}</b><br>${fmt(p.value[0])} cerradas<br>${fmt(p.value[1], 1)}% sin compensación`),
-      xAxis: valAxis({ name: "quejas cerradas", nameLocation: "middle", nameGap: 28, nameTextStyle: { color: C.axis, fontFamily: FONT } }),
-      yAxis: valAxis({ name: "% sin compensación", nameLocation: "middle", nameGap: 38, min: 50, max: 100, nameTextStyle: { color: C.axis, fontFamily: FONT } }),
+      tooltip: tooltip((p) => `<b>${p.data.name}</b><br>${fmt(p.value[0])} closed<br>${fmt(p.value[1], 1)}% with no compensation`),
+      xAxis: valAxis({ name: "complaints closed", nameLocation: "middle", nameGap: 28, nameTextStyle: { color: C.axis, fontFamily: FONT } }),
+      yAxis: valAxis({ name: "% with no compensation", nameLocation: "middle", nameGap: 38, min: 50, max: 100, nameTextStyle: { color: C.axis, fontFamily: FONT } }),
       series: [{
         type: "scatter", data, symbolSize: 15,
         label: { show: true, position: "right", formatter: (p) => p.data.name, color: C.ink, fontFamily: FONT, fontSize: 11.5 },
@@ -205,7 +241,7 @@
     mount("plot-q3-heatmap", {
       textStyle: baseText,
       grid: { left: leftFor("plot-q3-heatmap", 300), right: 52, top: 8, bottom: 28 },
-      tooltip: tooltip((p) => { const d = top[p.dataIndex]; return `<b>${PROD_SHORT[d.prod] || d.prod}</b><br>${d.issue}<br>${fmt(d.v, 1)}% sin compensación · n=${fmt(d.n)}`; }),
+      tooltip: tooltip((p) => { const d = top[p.dataIndex]; return `<b>${PROD_SHORT[d.prod] || d.prod}</b><br>${d.issue}<br>${fmt(d.v, 1)}% with no compensation · n=${fmt(d.n)}`; }),
       xAxis: valAxis({ max: 100, axisLabel: { formatter: "{value}%", color: C.axis, fontFamily: FONT } }),
       yAxis: catAxis({ data: top.map((d) => d.label), axisLabel: { color: C.axis, fontFamily: FONT, fontSize: 11.5, width: leftFor("plot-q3-heatmap", 300) - 14, overflow: "truncate" } }),
       series: [{ type: "bar", barMaxWidth: 18,
@@ -222,11 +258,13 @@
     mount("plot-q4-forest", {
       textStyle: baseText,
       grid: { left: leftFor("plot-q4-forest", 120), right: 40, top: 16, bottom: 40 },
-      tooltip: tooltip((p) => { const r = rows[p.dataIndex] || rows.find((x) => x.p === p.name); return r ? `<b>${r.p}</b><br>OR ${fmt(r.or, 2)} · IC [${fmt(r.lo, 2)}, ${fmt(r.hi, 2)}]` : ""; }),
-      xAxis: valAxis({ type: "log", min: 0.04, max: 1.4, name: "odds ratio (log) vs checking", nameLocation: "middle", nameGap: 28, nameTextStyle: { color: C.axis, fontFamily: FONT } }),
+      tooltip: tooltip((p) => { const r = rows[p.dataIndex] || rows.find((x) => x.p === p.name); return r ? `<b>${r.p}</b><br>OR ${fmt(r.or, 2)} · CI [${fmt(r.lo, 2)}, ${fmt(r.hi, 2)}]` : ""; }),
+      // min must clear the widest CI low (student loan ci_low=0.008), else its
+      // whisker draws outside the grid; clip:true on the custom series backstops it
+      xAxis: valAxis({ type: "log", min: 0.006, max: 1.4, name: "odds ratio (log) vs checking", nameLocation: "middle", nameGap: 28, nameTextStyle: { color: C.axis, fontFamily: FONT } }),
       yAxis: catAxis({ data: cats, axisLabel: { color: C.axis, fontFamily: FONT, fontSize: 12, width: leftFor("plot-q4-forest", 120) - 10, overflow: "truncate" } }),
       series: [
-        { type: "custom", renderItem: hWhisker, silent: true, data: rows.map((r) => [r.p, r.lo, r.hi]),
+        { type: "custom", renderItem: hWhisker, silent: true, clip: true, data: rows.map((r) => [r.p, r.lo, r.hi]),
           encode: { x: [1, 2], y: 0 } },
         { type: "scatter", data: rows.map((r) => ({ value: [r.or, r.p], itemStyle: { color: r.or < 0.15 ? C.accent : C.muted } })),
           symbolSize: 11,
@@ -241,7 +279,7 @@
     mount("plot-q4-channel", {
       textStyle: baseText,
       grid: { left: leftFor("plot-q4-channel", 90), right: 48, top: 8, bottom: 24 },
-      tooltip: tooltip((p) => `<b>${p.name}</b><br>${fmt(p.value, 1)}% con compensación`),
+      tooltip: tooltip((p) => `<b>${p.name}</b><br>${fmt(p.value, 1)}% with compensation`),
       xAxis: valAxis({ axisLabel: { formatter: "{value}%", color: C.axis, fontFamily: FONT } }),
       yAxis: catAxis({ data: rows.map((r) => r.submitted_via) }),
       series: [{ type: "bar", barMaxWidth: 20,
@@ -255,7 +293,7 @@
     mount("plot-q5-year", {
       textStyle: baseText,
       grid: { left: 44, right: 20, top: 20, bottom: 30 },
-      tooltip: tooltip((p) => { const r = rows[p.dataIndex]; return `<b>${r.year}</b><br>${fmt(r.untimely_pct, 2)}% fuera de plazo<br><span style="color:#96928a">IC [${fmt(r.wilson_low, 1)}, ${fmt(r.wilson_high, 1)}]</span>`; }),
+      tooltip: tooltip((p) => { const r = rows[p.dataIndex]; return `<b>${r.year}</b><br>${fmt(r.untimely_pct, 2)}% untimely<br><span style="color:#96928a">CI [${fmt(r.wilson_low, 1)}, ${fmt(r.wilson_high, 1)}]</span>`; }),
       xAxis: catAxis({ data: rows.map((r) => r.year) }),
       yAxis: valAxis({ axisLabel: { formatter: "{value}%", color: C.axis, fontFamily: FONT } }),
       series: [
@@ -271,7 +309,7 @@
     mount("plot-q5-product", {
       textStyle: baseText,
       grid: { left: leftFor("plot-q5-product", 120), right: 64, top: 8, bottom: 28 },
-      tooltip: tooltip((p) => { const r = rows.find((x) => (PROD_SHORT[x.product] || x.product) === (p.name)); return r ? `<b>${p.name}</b><br>${fmt(r.untimely_pct, 2)}% · n=${fmt(r.n_eval)}<br><span style="color:#96928a">IC [${fmt(r.wilson_low, 1)}, ${fmt(r.wilson_high, 1)}]</span>` : ""; }),
+      tooltip: tooltip((p) => { const r = rows.find((x) => (PROD_SHORT[x.product] || x.product) === (p.name)); return r ? `<b>${p.name}</b><br>${fmt(r.untimely_pct, 2)}% · n=${fmt(r.n_eval)}<br><span style="color:#96928a">CI [${fmt(r.wilson_low, 1)}, ${fmt(r.wilson_high, 1)}]</span>` : ""; }),
       xAxis: valAxis({ axisLabel: { formatter: "{value}%", color: C.axis, fontFamily: FONT } }),
       yAxis: catAxis({ data: cats, axisLabel: { color: C.axis, fontFamily: FONT, fontSize: 12, width: leftFor("plot-q5-product", 120) - 10, overflow: "truncate" } }),
       series: [
@@ -297,6 +335,22 @@
       q5Year(q5y); q5Product(q5p);
     };
     draw();
+
+    // Reveal on scroll: charts replay their build animation as they come into
+    // focus; hero KPIs count up from 0. The default state is already the final
+    // render, so if the observer never fires nothing is lost.
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver((entries, obs) => {
+        entries.forEach((e) => {
+          if (!e.isIntersecting) return;
+          if (e.target.classList.contains("plot")) animateIn(e.target.id);
+          else countUp(e.target);
+          obs.unobserve(e.target);
+        });
+      }, { threshold: 0.3, rootMargin: "0px 0px -8% 0px" });
+      document.querySelectorAll(".plot, .factsheet .v").forEach((el) => io.observe(el));
+    }
+
     let t;
     window.addEventListener("resize", () => { clearTimeout(t); t = setTimeout(draw, 180); });
   }).catch((e) => console.error("data-story load error", e));

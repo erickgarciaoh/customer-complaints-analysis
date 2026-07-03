@@ -113,6 +113,9 @@ figure.chart { margin: clamp(28px, 4vw, 48px) 0 0; }
 .chart-card .c-title { font-size: 1.06rem; font-weight: 600; color: var(--ink-900); margin: 0; }
 .chart-card .c-sub { font-size: 0.85rem; color: var(--canvas-700); margin: 4px 0 0; }
 .plot { width: 100%; }
+/* ECharts renders tooltips as real HTML inside .plot; the global dark `b` would
+   make the tooltip header (a <b>) ink-on-ink. Inherit the tooltip's light color. */
+.plot b, .plot strong { color: inherit; }
 figcaption {
   margin-top: var(--space-4); font-size: 0.92rem; color: var(--canvas-700); max-width: 62ch;
 }
@@ -125,11 +128,14 @@ figcaption .point { color: var(--ink-900); font-weight: 600; }
 /* method / coda */
 .method { background: var(--ink-900); color: var(--canvas-200); border-radius: var(--radius-lg); padding: clamp(20px, 3vw, 36px); }
 .method h3 { color: var(--canvas-50); margin-top: 0; font-size: 1.15rem; }
+/* on the dark method surface, override the global dark `strong` (ink-on-ink = invisible) */
+.method strong { color: var(--canvas-50); }
 .method code, .method .mono { font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent-on-dark); }
 .method ul { margin: 0; padding-left: 1.1em; }
 .method li { margin-block: 6px; color: var(--canvas-300); }
 .limits { margin-top: var(--space-8); }
-.limits li { margin-block: 8px; color: var(--canvas-700); }
+/* muted-on-dark: canvas-700 (#4a4741) on ink-900 is ~1.9:1 (fails); canvas-500 is ~5.7:1 and still reads as secondary */
+.limits li { margin-block: 8px; color: var(--canvas-500); }
 
 footer.site {
   padding-block: var(--space-16) var(--space-12); color: var(--canvas-700); font-size: 0.86rem;
