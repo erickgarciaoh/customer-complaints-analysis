@@ -20,7 +20,7 @@ Primer paso de cualquier sesión de trabajo: verificar que el MCP de SQL respond
 | 4 | Análisis: una vista por pregunta de negocio en esquema `analysis`; export a JSON estático; + modelo logístico de propensión (Python) para Q4 | Cada vista responde su pregunta; JSON generados; modelo Q4 con odds ratios | Hecho |
 | 5 | Diseño de delivery: mapeo historia→visual, layout (anti-bloatware) | Brief de visualización aprobado | Hecho |
 | 6 | HTML data-story en docs/ (front-end primario, hosteable en GitHub Pages), aplicando el design system de marca | Página carga, charts renderizan, usa tokens de marca | Hecho |
-| 7 | Power BI: modelo + DAX + reporte PBIR + tema derivado de los tokens de marca + captura (capa aditiva) | Reporte abre y renderiza con el theme de marca; captura en powerbi/captures | Pendiente |
+| 7 | Power BI: modelo + DAX + reporte PBIR + tema derivado de los tokens de marca + captura (capa aditiva) | Reporte abre y renderiza con el theme de marca; captura en powerbi/captures | Hecho |
 | 8 | Landing/repo: README de portfolio + deploy a GitHub Pages | Data-story en vivo accesible por URL | Pendiente |
 
 Regla de corte anti-abandono: las fases 1→6 forman una pieza de portfolio completa y publicable por sí sola. La 7 es aditiva; si baja la energía, parar en 6 con entregable terminado, no a medias.

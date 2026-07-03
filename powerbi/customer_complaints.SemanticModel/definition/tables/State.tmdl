@@ -1,8 +1,9 @@
-table 'core dim_state'
+table State
 	lineageTag: a655215e-a1ed-4353-a7f6-dc5bebf8599e
 
 	column state_key
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: f399335a-6c8a-494e-94b2-aaaea0cd6534
 		summarizeBy: none

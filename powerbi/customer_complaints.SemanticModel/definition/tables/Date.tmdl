@@ -1,8 +1,10 @@
-table 'core dim_date'
+table Date
 	lineageTag: 9b3bfd6d-797a-435b-9119-9de9b51d8219
+	dataCategory: Time
 
 	column date_key
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: baa929e6-efe8-4543-83a5-1790aed70670
 		summarizeBy: none
@@ -12,6 +14,7 @@ table 'core dim_date'
 
 	column full_date
 		dataType: dateTime
+		isUnique
 		formatString: Long Date
 		lineageTag: 058a81c8-4495-4c6e-a42e-4860dcc5b018
 		summarizeBy: none
@@ -30,7 +33,7 @@ table 'core dim_date'
 		dataType: int64
 		formatString: 0
 		lineageTag: 3c1d4045-afc6-49de-af88-d1171fd28eb1
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: year
 
 		annotation SummarizationSetBy = Automatic
@@ -39,7 +42,7 @@ table 'core dim_date'
 		dataType: int64
 		formatString: 0
 		lineageTag: 341e34e0-3b8b-42ec-81dd-a28c2ea75e87
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: quarter
 
 		annotation SummarizationSetBy = Automatic
@@ -48,7 +51,7 @@ table 'core dim_date'
 		dataType: int64
 		formatString: 0
 		lineageTag: 3c0c2998-b870-4161-863c-35c43b0a7bd1
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: month
 
 		annotation SummarizationSetBy = Automatic
@@ -65,7 +68,7 @@ table 'core dim_date'
 		dataType: int64
 		formatString: 0
 		lineageTag: af60ba97-56ed-45bd-adc6-3ec6dfc33b23
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: day_of_month
 
 		annotation SummarizationSetBy = Automatic
@@ -74,7 +77,7 @@ table 'core dim_date'
 		dataType: int64
 		formatString: 0
 		lineageTag: 04d3e0dc-0cb8-4c7c-9e2c-1f29688d42e4
-		summarizeBy: sum
+		summarizeBy: none
 		sourceColumn: day_of_week_iso
 
 		annotation SummarizationSetBy = Automatic

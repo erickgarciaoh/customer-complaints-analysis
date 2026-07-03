@@ -72,7 +72,7 @@ def main():
                                        "gridlineShow": True, "gridlineColor": solid(g("ink-600"))}],
                     "valueAxis": [{"labelColor": solid(g("canvas-500")), "titleColor": solid(g("canvas-500")),
                                     "gridlineShow": True, "gridlineColor": solid(g("ink-600"))}],
-                    "legend": [{"labelColor": solid(g("canvas-400")), "titleColor": solid(g("canvas-500"))}],
+                    "legend": [{"labelColor": solid(g("canvas-400"))}],
                     "labels": [{"color": solid(g("canvas-200"))}],
                 }
             },

@@ -1,8 +1,9 @@
-table 'core dim_taxonomy'
+table Taxonomy
 	lineageTag: 4c1f294c-d1ab-49c7-85a0-8974079c454a
 
 	column taxonomy_key
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: 96de2b66-03e7-494c-b079-6c5a54690356
 		summarizeBy: none
@@ -44,6 +45,7 @@ table 'core dim_taxonomy'
 
 	column nk
 		dataType: string
+		isHidden
 		lineageTag: 47c5e42e-6ef8-4bd2-8586-c80c4b92879b
 		summarizeBy: none
 		sourceColumn: nk

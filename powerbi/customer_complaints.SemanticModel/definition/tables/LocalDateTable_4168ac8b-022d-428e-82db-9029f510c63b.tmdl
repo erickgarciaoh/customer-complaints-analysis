@@ -110,7 +110,7 @@ table LocalDateTable_4168ac8b-022d-428e-82db-9029f510c63b
 
 	partition LocalDateTable_4168ac8b-022d-428e-82db-9029f510c63b = calculated
 		mode: import
-		source = Calendar(Date(Year(MIN('core dim_date'[full_date])), 1, 1), Date(Year(MAX('core dim_date'[full_date])), 12, 31))
+		source = Calendar(Date(Year(MIN('Date'[full_date])), 1, 1), Date(Year(MAX('Date'[full_date])), 12, 31))
 
 	annotation __PBI_LocalDateTable = true
 

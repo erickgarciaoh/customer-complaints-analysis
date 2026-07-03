@@ -1,0 +1,200 @@
+table Complaints
+	lineageTag: c8628c80-5b57-4e0a-b6a1-c31b37d10508
+
+	/// Total complaints (fact grain = one complaint).
+	measure '# Complaints' = COUNTROWS ( Complaints )
+		formatString: #,0
+		displayFolder: Measures
+		lineageTag: 31a4874f-ba4b-404a-8d6c-93f03c37baaa
+
+	/// Complaints with a resolution (excludes In progress).
+	measure '# Closed' = CALCULATE ( [# Complaints], Complaints[is_in_progress] = FALSE () )
+		formatString: #,0
+		displayFolder: Measures
+		lineageTag: 76f51251-ba7f-48d8-b036-f2f4780ffb87
+
+	/// Complaints closed with monetary relief.
+	measure '# Monetary Relief' = CALCULATE ( [# Complaints], Complaints[is_monetary_relief] = TRUE () )
+		formatString: #,0
+		displayFolder: Measures
+		lineageTag: bdbdeaa0-39ac-4253-8e93-f1a8aa7fce67
+
+	/// Complaints closed with monetary or non-monetary relief.
+	measure '# Any Relief' = CALCULATE ( [# Complaints], Complaints[is_any_relief] = TRUE () )
+		formatString: #,0
+		displayFolder: Measures
+		lineageTag: 4dbb7baf-2843-4c16-8e78-0aaee9f06609
+
+	/// Complaints with a Yes/No timeliness flag (In progress is blank, excluded).
+	measure '# Evaluable' = CALCULATE ( [# Complaints], NOT ISBLANK ( Complaints[is_timely] ) )
+		formatString: #,0
+		displayFolder: Measures
+		lineageTag: ffbd0a9c-a644-4337-a9f9-2cf87abde3a1
+
+	/// Complaints with an untimely response (No). Excludes In progress blanks, which DAX would otherwise coerce to FALSE.
+	measure '# Untimely' = CALCULATE ( [# Complaints], Complaints[is_timely] = FALSE () && NOT ISBLANK ( Complaints[is_timely] ) )
+		formatString: #,0
+		displayFolder: Measures
+		lineageTag: 8f72da9f-e3d5-4de0-93bf-1e9a1c058076
+
+	/// Share of closed complaints closed with monetary relief.
+	measure 'Monetary Relief Rate' = DIVIDE ( [# Monetary Relief], [# Closed] )
+		formatString: 0.0%
+		displayFolder: Measures
+		lineageTag: 1de5a58c-50b6-4dbe-ba90-edfc418992a1
+
+	/// Share of closed complaints with any relief.
+	measure 'Any Relief Rate' = DIVIDE ( [# Any Relief], [# Closed] )
+		formatString: 0.0%
+		displayFolder: Measures
+		lineageTag: 2be7a8c4-63ff-4498-b053-01e9897d76eb
+
+	/// Share of closed complaints closed without any relief (unfavorable).
+	measure 'No Relief Rate' = 1 - [Any Relief Rate]
+		formatString: 0.0%
+		displayFolder: Measures
+		lineageTag: 323e3cdb-d2fd-4d98-bd6e-196ca8cd2065
+
+	/// Share of evaluable complaints answered late (Wilson CIs used in the HTML story).
+	measure 'Untimely Rate' = DIVIDE ( [# Untimely], [# Evaluable] )
+		formatString: 0.0%
+		displayFolder: Measures
+		lineageTag: 895191f5-111c-4a82-a8a8-f4fd0bcf45fc
+
+	/// Average days from CFPB receipt (submitted) to send-to-company (received).
+	measure 'Avg Lag (days)' = AVERAGE ( Complaints[lag_days] )
+		formatString: 0.0
+		displayFolder: Measures
+		lineageTag: b6eddad8-3de7-4552-b98b-c16123e32a73
+
+	column complaint_id
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: df96809a-d15c-48dc-89d9-aaaebd2fc8bf
+		summarizeBy: none
+		sourceColumn: complaint_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column date_submitted_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d525b2fe-578a-4239-bedf-bef9735d186e
+		summarizeBy: sum
+		sourceColumn: date_submitted_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column date_received_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: e3bb1620-b41e-4ea3-befc-5f4f4eb9a99c
+		summarizeBy: none
+		sourceColumn: date_received_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column taxonomy_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 0caa4740-6f34-4b2a-b998-b4f125c7dd63
+		summarizeBy: none
+		sourceColumn: taxonomy_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2e243735-31e4-4764-bd41-b0b920bcbf23
+		summarizeBy: none
+		sourceColumn: channel_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column state_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: a7cfa480-3346-4117-b843-d2c0b456f7a3
+		summarizeBy: none
+		sourceColumn: state_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column response_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 31789d27-c6c0-4252-8a7c-804a889ced5f
+		summarizeBy: none
+		sourceColumn: response_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column lag_days
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 87d27026-3c53-45e0-8083-59e0b29deab9
+		summarizeBy: none
+		sourceColumn: lag_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_monetary_relief
+		dataType: boolean
+		isHidden
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: b712cd33-7ba2-4851-a407-78c212a91b6a
+		summarizeBy: none
+		sourceColumn: is_monetary_relief
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_any_relief
+		dataType: boolean
+		isHidden
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 44bfd339-529e-4aa6-98e1-7808b520ad1a
+		summarizeBy: none
+		sourceColumn: is_any_relief
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_timely
+		dataType: boolean
+		isHidden
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 466663d7-6819-40d7-95b3-d62cac9e162c
+		summarizeBy: none
+		sourceColumn: is_timely
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_in_progress
+		dataType: boolean
+		isHidden
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: c2ccab4b-118c-4cbd-8dec-c211e9ef924e
+		summarizeBy: none
+		sourceColumn: is_in_progress
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'core fact_complaint' = m
+		mode: import
+		source =
+				let
+				  Source = Sql.Database("XTREMUS\DB001", "customer_complaints"),
+				  #"Navigation 1" = Source{[Schema = "core", Item = "fact_complaint"]}[Data]
+				in
+				  #"Navigation 1"
+
+	annotation PBI_ResultType = Table
+

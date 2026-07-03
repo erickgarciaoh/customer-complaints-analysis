@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.10.0/schema.json",
+  "name": "8a66cc9e52af64bfafd2",
+  "position": {
+    "x": 340,
+    "y": 232,
+    "z": 21,
+    "height": 52,
+    "width": 460,
+    "tabOrder": 21
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Taxonomy"
+                    }
+                  },
+                  "Property": "product"
+                }
+              },
+              "queryRef": "Taxonomy.product",
+              "nativeQueryRef": "product",
+              "active": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

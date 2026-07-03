@@ -1,8 +1,9 @@
-table 'core dim_response'
+table Response
 	lineageTag: 2ddf1bf1-075b-4c4f-be70-2a0b32ff4d1b
 
 	column response_key
 		dataType: int64
+		isHidden
 		formatString: 0
 		lineageTag: 4d1b53e2-3098-4a4b-9125-0c35a9cd3c84
 		summarizeBy: none
@@ -20,6 +21,7 @@ table 'core dim_response'
 
 	column is_relief
 		dataType: boolean
+		isHidden
 		formatString: """TRUE"";""TRUE"";""FALSE"""
 		lineageTag: 769beda7-d8fe-45bd-9281-bd7923eaa4db
 		summarizeBy: none
@@ -29,6 +31,7 @@ table 'core dim_response'
 
 	column is_monetary_relief
 		dataType: boolean
+		isHidden
 		formatString: """TRUE"";""TRUE"";""FALSE"""
 		lineageTag: 02b5883c-35fa-4d86-8feb-0635706b6f8d
 		summarizeBy: none
@@ -38,6 +41,7 @@ table 'core dim_response'
 
 	column is_in_progress
 		dataType: boolean
+		isHidden
 		formatString: """TRUE"";""TRUE"";""FALSE"""
 		lineageTag: 09b0e3e9-11a3-4e01-a278-27b478b176db
 		summarizeBy: none
